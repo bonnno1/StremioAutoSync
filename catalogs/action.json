@@ -1,8 +1,8 @@
 [
   {
-    "name": "Strike Back",
+    "name": "The Lord of the Rings: The Rings of Power",
     "type": "series",
-    "imdb_id": "tt1492179"
+    "imdb_id": "tt7631058"
   },
   {
     "name": "Doctor Who",
@@ -10,14 +10,24 @@
     "imdb_id": "tt0436992"
   },
   {
-    "name": "The Lord of the Rings: The Rings of Power",
+    "name": "Strike Back",
     "type": "series",
-    "imdb_id": "tt7631058"
+    "imdb_id": "tt1492179"
+  },
+  {
+    "name": "Pokémon",
+    "type": "series",
+    "imdb_id": "tt0168366"
   },
   {
     "name": "Person of Interest",
     "type": "series",
     "imdb_id": "tt1839578"
+  },
+  {
+    "name": "Xena: Warrior Princess",
+    "type": "series",
+    "imdb_id": "tt0112230"
   },
   {
     "name": "The Legend of Korra",
@@ -30,14 +40,9 @@
     "imdb_id": "tt0096542"
   },
   {
-    "name": "Pokémon",
+    "name": "Naruto Shippūden",
     "type": "series",
-    "imdb_id": "tt0168366"
-  },
-  {
-    "name": "UFO",
-    "type": "series",
-    "imdb_id": "tt0063962"
+    "imdb_id": "tt0988824"
   },
   {
     "name": "Doraemon",
@@ -45,24 +50,9 @@
     "imdb_id": "tt4083422"
   },
   {
-    "name": "Xena: Warrior Princess",
-    "type": "series",
-    "imdb_id": "tt0112230"
-  },
-  {
     "name": "NCIS",
     "type": "series",
     "imdb_id": "tt0364845"
-  },
-  {
-    "name": "C.I.D.",
-    "type": "series",
-    "imdb_id": "tt0401916"
-  },
-  {
-    "name": "Kamen Rider",
-    "type": "series",
-    "imdb_id": "tt0156214"
   },
   {
     "name": "One Piece",
@@ -70,14 +60,24 @@
     "imdb_id": "tt0388629"
   },
   {
-    "name": "Manimal",
+    "name": "Kamen Rider",
     "type": "series",
-    "imdb_id": "tt0085051"
+    "imdb_id": "tt0156214"
   },
   {
-    "name": "Naruto Shippūden",
+    "name": "UFO",
     "type": "series",
-    "imdb_id": "tt0988824"
+    "imdb_id": "tt0063962"
+  },
+  {
+    "name": "C.I.D.",
+    "type": "series",
+    "imdb_id": "tt0401916"
+  },
+  {
+    "name": "Teen Titans Go!",
+    "type": "series",
+    "imdb_id": "tt2771780"
   },
   {
     "name": "Ninja Boy Rantaro",
@@ -90,13 +90,13 @@
     "imdb_id": "tt0944947"
   },
   {
-    "name": "Teen Titans Go!",
-    "type": "series",
-    "imdb_id": "tt2771780"
-  },
-  {
     "name": "Reacher",
     "type": "series",
     "imdb_id": "tt9288030"
+  },
+  {
+    "name": "Bleach",
+    "type": "series",
+    "imdb_id": "tt0434665"
   }
 ]

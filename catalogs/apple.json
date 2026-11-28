@@ -25,6 +25,11 @@
     "imdb_id": "tt32375763"
   },
   {
+    "name": "Severance",
+    "type": "series",
+    "imdb_id": "tt11280740"
+  },
+  {
     "name": "For All Mankind",
     "type": "series",
     "imdb_id": "tt7772588"
@@ -35,19 +40,9 @@
     "imdb_id": "tt31710249"
   },
   {
-    "name": "Severance",
-    "type": "series",
-    "imdb_id": "tt11280740"
-  },
-  {
     "name": "The Morning Show",
     "type": "series",
     "imdb_id": "tt7203552"
-  },
-  {
-    "name": "Dark Matter",
-    "type": "series",
-    "imdb_id": "tt19231492"
   },
   {
     "name": "Foundation",
@@ -55,14 +50,19 @@
     "imdb_id": "tt0804484"
   },
   {
-    "name": "See",
+    "name": "Dark Matter",
     "type": "series",
-    "imdb_id": "tt7949218"
+    "imdb_id": "tt19231492"
   },
   {
     "name": "Shrinking",
     "type": "series",
     "imdb_id": "tt15677150"
+  },
+  {
+    "name": "See",
+    "type": "series",
+    "imdb_id": "tt7949218"
   },
   {
     "name": "Invasion",
@@ -75,14 +75,14 @@
     "imdb_id": "tt17220216"
   },
   {
-    "name": "Your Friends & Neighbors",
-    "type": "series",
-    "imdb_id": "tt30459041"
-  },
-  {
     "name": "Widow's Bay",
     "type": "series",
     "imdb_id": "tt33332385"
+  },
+  {
+    "name": "Your Friends & Neighbors",
+    "type": "series",
+    "imdb_id": "tt30459041"
   },
   {
     "name": "Carpool Karaoke: The Series",
@@ -95,8 +95,8 @@
     "imdb_id": "tt8068860"
   },
   {
-    "name": "Pluribus",
+    "name": "Sugar",
     "type": "series",
-    "imdb_id": "tt22202452"
+    "imdb_id": "tt16418808"
   }
 ]

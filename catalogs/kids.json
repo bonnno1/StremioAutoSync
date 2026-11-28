@@ -15,14 +15,14 @@
     "imdb_id": "tt0294196"
   },
   {
-    "name": "Miraculous: Tales of Ladybug & Cat Noir",
-    "type": "series",
-    "imdb_id": "tt2580046"
-  },
-  {
     "name": "Sesame Street",
     "type": "series",
     "imdb_id": "tt0063951"
+  },
+  {
+    "name": "Miraculous: Tales of Ladybug & Cat Noir",
+    "type": "series",
+    "imdb_id": "tt2580046"
   },
   {
     "name": "Doraemon",
@@ -30,24 +30,24 @@
     "imdb_id": "tt0069576"
   },
   {
-    "name": "Peppa Pig",
-    "type": "series",
-    "imdb_id": "tt0426769"
-  },
-  {
     "name": "PAW Patrol",
     "type": "series",
     "imdb_id": "tt3121722"
   },
   {
-    "name": "Ninjago: Masters of Spinjitzu",
+    "name": "Peppa Pig",
     "type": "series",
-    "imdb_id": "tt1871731"
+    "imdb_id": "tt0426769"
   },
   {
     "name": "Rugrats",
     "type": "series",
     "imdb_id": "tt0101188"
+  },
+  {
+    "name": "Ninjago: Masters of Spinjitzu",
+    "type": "series",
+    "imdb_id": "tt1871731"
   },
   {
     "name": "Duel Masters",
@@ -58,6 +58,11 @@
     "name": "New Looney Tunes",
     "type": "series",
     "imdb_id": "tt4558858"
+  },
+  {
+    "name": "Pokémon Horizons",
+    "type": "series",
+    "imdb_id": "tt26692417"
   },
   {
     "name": "My Little Pony: Friendship Is Magic",
@@ -80,11 +85,6 @@
     "imdb_id": "tt0198254"
   },
   {
-    "name": "Pokémon Horizons",
-    "type": "series",
-    "imdb_id": "tt26692417"
-  },
-  {
     "name": "HANAKAPPA",
     "type": "series",
     "imdb_id": "tt12826684"
@@ -93,5 +93,10 @@
     "name": "The Loud House",
     "type": "series",
     "imdb_id": "tt4859164"
+  },
+  {
+    "name": "Chiikawa",
+    "type": "series",
+    "imdb_id": "tt26997679"
   }
 ]
