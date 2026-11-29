@@ -5,19 +5,14 @@
     "imdb_id": "tt1826940"
   },
   {
-    "name": "Two and a Half Men",
-    "type": "series",
-    "imdb_id": "tt0369179"
-  },
-  {
     "name": "The Rookie",
     "type": "series",
     "imdb_id": "tt7587890"
   },
   {
-    "name": "The Bear",
+    "name": "Two and a Half Men",
     "type": "series",
-    "imdb_id": "tt14452776"
+    "imdb_id": "tt0369179"
   },
   {
     "name": "Eureka",
@@ -35,11 +30,6 @@
     "imdb_id": "tt1442437"
   },
   {
-    "name": "It's Always Sunny in Philadelphia",
-    "type": "series",
-    "imdb_id": "tt0472954"
-  },
-  {
     "name": "Community",
     "type": "series",
     "imdb_id": "tt1439629"
@@ -50,9 +40,9 @@
     "imdb_id": "tt0386676"
   },
   {
-    "name": "Seinfeld",
+    "name": "Friends",
     "type": "series",
-    "imdb_id": "tt0098904"
+    "imdb_id": "tt0108778"
   },
   {
     "name": "Succession",
@@ -60,19 +50,34 @@
     "imdb_id": "tt7660850"
   },
   {
+    "name": "Seinfeld",
+    "type": "series",
+    "imdb_id": "tt0098904"
+  },
+  {
     "name": "Family Guy",
     "type": "series",
     "imdb_id": "tt0182576"
   },
   {
-    "name": "Friends",
+    "name": "The Bear",
     "type": "series",
-    "imdb_id": "tt0108778"
+    "imdb_id": "tt14452776"
+  },
+  {
+    "name": "Watch What Happens Live with Andy Cohen",
+    "type": "series",
+    "imdb_id": "tt2057880"
   },
   {
     "name": "Phineas and Ferb",
     "type": "series",
     "imdb_id": "tt0852863"
+  },
+  {
+    "name": "It's Always Sunny in Philadelphia",
+    "type": "series",
+    "imdb_id": "tt0472954"
   },
   {
     "name": "The Simpsons",
@@ -83,11 +88,6 @@
     "name": "What We Do in the Shadows",
     "type": "series",
     "imdb_id": "tt7908628"
-  },
-  {
-    "name": "Watch What Happens Live with Andy Cohen",
-    "type": "series",
-    "imdb_id": "tt2057880"
   },
   {
     "name": "The Tonight Show Starring Jimmy Fallon",
