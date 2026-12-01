@@ -5,6 +5,11 @@
     "imdb_id": "tt14413964"
   },
   {
+    "name": "Hexed",
+    "type": "movie",
+    "imdb_id": "tt38077943"
+  },
+  {
     "name": "Guarding Stars",
     "type": "movie",
     "imdb_id": "tt6611324"
@@ -13,11 +18,6 @@
     "name": "Wicker",
     "type": "movie",
     "imdb_id": "tt29611136"
-  },
-  {
-    "name": "Sex and the Single Girl",
-    "type": "movie",
-    "imdb_id": "tt0058580"
   },
   {
     "name": "Home Alone",
@@ -30,6 +30,11 @@
     "imdb_id": "tt34966140"
   },
   {
+    "name": "Sex and the Single Girl",
+    "type": "movie",
+    "imdb_id": "tt0058580"
+  },
+  {
     "name": "Clashing Through the Snow",
     "type": "movie",
     "imdb_id": "tt39316936"
@@ -40,19 +45,14 @@
     "imdb_id": "tt38773219"
   },
   {
-    "name": "Buddy",
-    "type": "movie",
-    "imdb_id": "tt37281055"
-  },
-  {
     "name": "Toy Story 5",
     "type": "movie",
     "imdb_id": "tt29355505"
   },
   {
-    "name": "Coyote vs. Acme",
+    "name": "Buddy",
     "type": "movie",
-    "imdb_id": "tt1756855"
+    "imdb_id": "tt37281055"
   },
   {
     "name": "A Dog's Perfect Christmas",
@@ -60,29 +60,24 @@
     "imdb_id": "tt38515310"
   },
   {
-    "name": "Deadpool & Wolverine",
-    "type": "movie",
-    "imdb_id": "tt6263850"
-  },
-  {
-    "name": "Minions & Monsters",
-    "type": "movie",
-    "imdb_id": "tt32890033"
-  },
-  {
     "name": "Parasite",
     "type": "movie",
     "imdb_id": "tt6751668"
   },
   {
-    "name": "Home Alone 2: Lost in New York",
+    "name": "Coyote vs. Acme",
     "type": "movie",
-    "imdb_id": "tt0104431"
+    "imdb_id": "tt1756855"
   },
   {
-    "name": "Moana",
+    "name": "Deadpool & Wolverine",
     "type": "movie",
-    "imdb_id": "tt27419466"
+    "imdb_id": "tt6263850"
+  },
+  {
+    "name": "The Favor",
+    "type": "movie",
+    "imdb_id": "tt0109783"
   },
   {
     "name": "Jailer 2",
@@ -90,13 +85,13 @@
     "imdb_id": "tt33318732"
   },
   {
-    "name": "How the Grinch Stole Christmas",
+    "name": "Home Alone 2: Lost in New York",
     "type": "movie",
-    "imdb_id": "tt0170016"
+    "imdb_id": "tt0104431"
   },
   {
-    "name": "Pulp Fiction",
+    "name": "Beauty and the Beat",
     "type": "movie",
-    "imdb_id": "tt0110912"
+    "imdb_id": "tt39045344"
   }
 ]

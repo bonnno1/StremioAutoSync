@@ -25,9 +25,9 @@
     "imdb_id": "tt29355505"
   },
   {
-    "name": "Coraline",
+    "name": "Spirited Away",
     "type": "movie",
-    "imdb_id": "tt0327597"
+    "imdb_id": "tt0245429"
   },
   {
     "name": "Coyote vs. Acme",
@@ -35,14 +35,9 @@
     "imdb_id": "tt1756855"
   },
   {
-    "name": "Spirited Away",
+    "name": "Coraline",
     "type": "movie",
-    "imdb_id": "tt0245429"
-  },
-  {
-    "name": "Minions & Monsters",
-    "type": "movie",
-    "imdb_id": "tt32890033"
+    "imdb_id": "tt0327597"
   },
   {
     "name": "Home Alone 2: Lost in New York",
@@ -50,19 +45,19 @@
     "imdb_id": "tt0104431"
   },
   {
-    "name": "Moana",
-    "type": "movie",
-    "imdb_id": "tt27419466"
-  },
-  {
     "name": "How the Grinch Stole Christmas",
     "type": "movie",
     "imdb_id": "tt0170016"
   },
   {
-    "name": "Coco",
+    "name": "Minions & Monsters",
     "type": "movie",
-    "imdb_id": "tt2380307"
+    "imdb_id": "tt32890033"
+  },
+  {
+    "name": "Moana",
+    "type": "movie",
+    "imdb_id": "tt27419466"
   },
   {
     "name": "Zootopia 2",
@@ -70,9 +65,19 @@
     "imdb_id": "tt26443597"
   },
   {
+    "name": "Toy Story",
+    "type": "movie",
+    "imdb_id": "tt0114709"
+  },
+  {
     "name": "The Super Mario Galaxy Movie",
     "type": "movie",
     "imdb_id": "tt28650488"
+  },
+  {
+    "name": "Coco",
+    "type": "movie",
+    "imdb_id": "tt2380307"
   },
   {
     "name": "The Cat in the Hat",
@@ -80,23 +85,18 @@
     "imdb_id": "tt2321555"
   },
   {
-    "name": "Toy Story",
+    "name": "The Lion King",
     "type": "movie",
-    "imdb_id": "tt0114709"
+    "imdb_id": "tt0110357"
+  },
+  {
+    "name": "Alvin and the Chipmunks: The Squeakquel",
+    "type": "movie",
+    "imdb_id": "tt1231580"
   },
   {
     "name": "The Grinch",
     "type": "movie",
     "imdb_id": "tt2709692"
-  },
-  {
-    "name": "Shrek",
-    "type": "movie",
-    "imdb_id": "tt0126029"
-  },
-  {
-    "name": "The Lion King",
-    "type": "movie",
-    "imdb_id": "tt0110357"
   }
 ]

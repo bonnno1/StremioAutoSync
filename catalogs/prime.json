@@ -65,11 +65,6 @@
     "imdb_id": "tt5057054"
   },
   {
-    "name": "Fallout",
-    "type": "series",
-    "imdb_id": "tt12637874"
-  },
-  {
     "name": "The Legend of Vox Machina",
     "type": "series",
     "imdb_id": "tt11247158"
@@ -80,13 +75,18 @@
     "imdb_id": "tt1740299"
   },
   {
-    "name": "Off Campus",
+    "name": "Fallout",
     "type": "series",
-    "imdb_id": "tt33546863"
+    "imdb_id": "tt12637874"
   },
   {
     "name": "The Marvelous Mrs. Maisel",
     "type": "series",
     "imdb_id": "tt5788792"
+  },
+  {
+    "name": "Off Campus",
+    "type": "series",
+    "imdb_id": "tt33546863"
   }
 ]

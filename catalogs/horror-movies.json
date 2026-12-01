@@ -1,13 +1,13 @@
 [
   {
-    "name": "Resident Evil",
-    "type": "movie",
-    "imdb_id": "tt35538033"
-  },
-  {
     "name": "Hansel & Gretel's Halloween",
     "type": "movie",
     "imdb_id": "tt41927454"
+  },
+  {
+    "name": "Resident Evil",
+    "type": "movie",
+    "imdb_id": "tt35538033"
   },
   {
     "name": "Other Mommy",
@@ -15,9 +15,9 @@
     "imdb_id": "tt36586020"
   },
   {
-    "name": "Apocalypse Z: New World",
+    "name": "La venganza del Charro Negro",
     "type": "movie",
-    "imdb_id": "tt37522541"
+    "imdb_id": "tt37959568"
   },
   {
     "name": "Breeder",
@@ -25,24 +25,29 @@
     "imdb_id": "tt9213874"
   },
   {
+    "name": "Apocalypse Z: New World",
+    "type": "movie",
+    "imdb_id": "tt37522541"
+  },
+  {
     "name": "Beware Boiúna",
     "type": "movie",
     "imdb_id": "tt10377864"
   },
   {
-    "name": "La venganza del Charro Negro",
+    "name": "Clayface",
     "type": "movie",
-    "imdb_id": "tt37959568"
-  },
-  {
-    "name": "A Story of Derry",
-    "type": "movie",
-    "imdb_id": "tt50389959"
+    "imdb_id": "tt34890576"
   },
   {
     "name": "Obsession",
     "type": "movie",
     "imdb_id": "tt37287335"
+  },
+  {
+    "name": "A Story of Derry",
+    "type": "movie",
+    "imdb_id": "tt50389959"
   },
   {
     "name": "Dracula Eternal",
@@ -55,6 +60,11 @@
     "imdb_id": "tt34384661"
   },
   {
+    "name": "Conjuring: The Beyond",
+    "type": "movie",
+    "imdb_id": "tt20204164"
+  },
+  {
     "name": "Buddy",
     "type": "movie",
     "imdb_id": "tt37281055"
@@ -63,11 +73,6 @@
     "name": "Colony",
     "type": "movie",
     "imdb_id": "tt34385135"
-  },
-  {
-    "name": "Conjuring: The Beyond",
-    "type": "movie",
-    "imdb_id": "tt20204164"
   },
   {
     "name": "Insidious: Out of the Further",
@@ -80,14 +85,9 @@
     "imdb_id": "tt0327597"
   },
   {
-    "name": "Clayface",
+    "name": "Backrooms",
     "type": "movie",
-    "imdb_id": "tt34890576"
-  },
-  {
-    "name": "Great White Waters",
-    "type": "movie",
-    "imdb_id": "tt37025253"
+    "imdb_id": "tt26657236"
   },
   {
     "name": "Godzilla Minus One",
@@ -95,8 +95,8 @@
     "imdb_id": "tt23289160"
   },
   {
-    "name": "Backrooms",
+    "name": "Weapons",
     "type": "movie",
-    "imdb_id": "tt26657236"
+    "imdb_id": "tt26581740"
   }
 ]

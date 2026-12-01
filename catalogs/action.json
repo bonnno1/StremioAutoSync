@@ -20,19 +20,9 @@
     "imdb_id": "tt0168366"
   },
   {
-    "name": "Person of Interest",
-    "type": "series",
-    "imdb_id": "tt1839578"
-  },
-  {
     "name": "The Legend of Korra",
     "type": "series",
     "imdb_id": "tt1695360"
-  },
-  {
-    "name": "Baywatch",
-    "type": "series",
-    "imdb_id": "tt0096542"
   },
   {
     "name": "Doraemon",
@@ -40,9 +30,19 @@
     "imdb_id": "tt4083422"
   },
   {
+    "name": "Person of Interest",
+    "type": "series",
+    "imdb_id": "tt1839578"
+  },
+  {
     "name": "Xena: Warrior Princess",
     "type": "series",
     "imdb_id": "tt0112230"
+  },
+  {
+    "name": "Baywatch",
+    "type": "series",
+    "imdb_id": "tt0096542"
   },
   {
     "name": "NCIS",
@@ -55,19 +55,14 @@
     "imdb_id": "tt0156214"
   },
   {
-    "name": "Naruto Shippūden",
-    "type": "series",
-    "imdb_id": "tt0988824"
-  },
-  {
     "name": "C.I.D.",
     "type": "series",
     "imdb_id": "tt0401916"
   },
   {
-    "name": "One Piece",
+    "name": "Naruto Shippūden",
     "type": "series",
-    "imdb_id": "tt0388629"
+    "imdb_id": "tt0988824"
   },
   {
     "name": "Ninja Boy Rantaro",
@@ -80,14 +75,19 @@
     "imdb_id": "tt0944947"
   },
   {
+    "name": "One Piece",
+    "type": "series",
+    "imdb_id": "tt0388629"
+  },
+  {
     "name": "Teen Titans Go!",
     "type": "series",
     "imdb_id": "tt2771780"
   },
   {
-    "name": "UFO",
+    "name": "Sítio do Picapau Amarelo",
     "type": "series",
-    "imdb_id": "tt0063962"
+    "imdb_id": "tt0294196"
   },
   {
     "name": "Reacher",
@@ -95,8 +95,8 @@
     "imdb_id": "tt9288030"
   },
   {
-    "name": "Sítio do Picapau Amarelo",
+    "name": "Doctor Who",
     "type": "series",
-    "imdb_id": "tt0294196"
+    "imdb_id": "tt0056751"
   }
 ]

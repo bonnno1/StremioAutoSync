@@ -25,6 +25,11 @@
     "imdb_id": "tt0401916"
   },
   {
+    "name": "Good Mythical Morning",
+    "type": "series",
+    "imdb_id": "tt4087032"
+  },
+  {
     "name": "The Order",
     "type": "series",
     "imdb_id": "tt8295472"
@@ -33,11 +38,6 @@
     "name": "MINDHUNTER",
     "type": "series",
     "imdb_id": "tt5290382"
-  },
-  {
-    "name": "Good Mythical Morning",
-    "type": "series",
-    "imdb_id": "tt4087032"
   },
   {
     "name": "Sesame Street",
@@ -55,14 +55,14 @@
     "imdb_id": "tt4574334"
   },
   {
-    "name": "The Body",
-    "type": "series",
-    "imdb_id": "tt8014982"
-  },
-  {
     "name": "Star Wars: The Clone Wars",
     "type": "series",
     "imdb_id": "tt0458290"
+  },
+  {
+    "name": "The Body",
+    "type": "series",
+    "imdb_id": "tt8014982"
   },
   {
     "name": "Orange Is the New Black",
@@ -80,14 +80,14 @@
     "imdb_id": "tt4859164"
   },
   {
-    "name": "Arrested Development",
-    "type": "series",
-    "imdb_id": "tt0367279"
-  },
-  {
     "name": "The Hunting Wives",
     "type": "series",
     "imdb_id": "tt31038430"
+  },
+  {
+    "name": "Arrested Development",
+    "type": "series",
+    "imdb_id": "tt0367279"
   },
   {
     "name": "Squid Game",
@@ -95,8 +95,8 @@
     "imdb_id": "tt10919420"
   },
   {
-    "name": "BoJack Horseman",
+    "name": "House of Cards",
     "type": "series",
-    "imdb_id": "tt3398228"
+    "imdb_id": "tt1856010"
   }
 ]
