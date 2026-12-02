@@ -1,18 +1,8 @@
 [
   {
-    "name": "The Gilded Age",
-    "type": "series",
-    "imdb_id": "tt4406178"
-  },
-  {
     "name": "The Rookie",
     "type": "series",
     "imdb_id": "tt7587890"
-  },
-  {
-    "name": "New Girl",
-    "type": "series",
-    "imdb_id": "tt1826940"
   },
   {
     "name": "The Wire",
@@ -20,29 +10,9 @@
     "imdb_id": "tt0306414"
   },
   {
-    "name": "Black Mirror",
-    "type": "series",
-    "imdb_id": "tt2085059"
-  },
-  {
-    "name": "Slow Horses",
-    "type": "series",
-    "imdb_id": "tt5875444"
-  },
-  {
     "name": "MobLand",
     "type": "series",
     "imdb_id": "tt31510819"
-  },
-  {
-    "name": "The Lord of the Rings: The Rings of Power",
-    "type": "series",
-    "imdb_id": "tt7631058"
-  },
-  {
-    "name": "Two and a Half Men",
-    "type": "series",
-    "imdb_id": "tt0369179"
   },
   {
     "name": "The Mentalist",
@@ -50,44 +20,9 @@
     "imdb_id": "tt1196946"
   },
   {
-    "name": "Doctor Who",
+    "name": "Slow Horses",
     "type": "series",
-    "imdb_id": "tt0436992"
-  },
-  {
-    "name": "The Queen of Flow",
-    "type": "series",
-    "imdb_id": "tt8560918"
-  },
-  {
-    "name": "Eureka",
-    "type": "series",
-    "imdb_id": "tt0796264"
-  },
-  {
-    "name": "How I Met Your Mother",
-    "type": "series",
-    "imdb_id": "tt0460649"
-  },
-  {
-    "name": "Modern Family",
-    "type": "series",
-    "imdb_id": "tt1442437"
-  },
-  {
-    "name": "Ozark",
-    "type": "series",
-    "imdb_id": "tt5071412"
-  },
-  {
-    "name": "American Horror Story",
-    "type": "series",
-    "imdb_id": "tt1844624"
-  },
-  {
-    "name": "Friends",
-    "type": "series",
-    "imdb_id": "tt0108778"
+    "imdb_id": "tt5875444"
   },
   {
     "name": "Watch What Happens Live with Andy Cohen",
@@ -95,8 +30,73 @@
     "imdb_id": "tt2057880"
   },
   {
+    "name": "Doctor Who",
+    "type": "series",
+    "imdb_id": "tt0436992"
+  },
+  {
+    "name": "Two and a Half Men",
+    "type": "series",
+    "imdb_id": "tt0369179"
+  },
+  {
+    "name": "Modern Family",
+    "type": "series",
+    "imdb_id": "tt1442437"
+  },
+  {
+    "name": "The Gilded Age",
+    "type": "series",
+    "imdb_id": "tt4406178"
+  },
+  {
+    "name": "How I Met Your Mother",
+    "type": "series",
+    "imdb_id": "tt0460649"
+  },
+  {
+    "name": "The Bear",
+    "type": "series",
+    "imdb_id": "tt14452776"
+  },
+  {
+    "name": "Black Mirror",
+    "type": "series",
+    "imdb_id": "tt2085059"
+  },
+  {
+    "name": "The Queen of Flow",
+    "type": "series",
+    "imdb_id": "tt8560918"
+  },
+  {
+    "name": "American Horror Story",
+    "type": "series",
+    "imdb_id": "tt1844624"
+  },
+  {
     "name": "The Office",
     "type": "series",
     "imdb_id": "tt0386676"
+  },
+  {
+    "name": "The Voice",
+    "type": "series",
+    "imdb_id": "tt1839337"
+  },
+  {
+    "name": "New Girl",
+    "type": "series",
+    "imdb_id": "tt1826940"
+  },
+  {
+    "name": "It's Always Sunny in Philadelphia",
+    "type": "series",
+    "imdb_id": "tt0472954"
+  },
+  {
+    "name": "Friends",
+    "type": "series",
+    "imdb_id": "tt0108778"
   }
 ]

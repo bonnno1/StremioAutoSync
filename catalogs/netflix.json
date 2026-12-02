@@ -30,6 +30,11 @@
     "imdb_id": "tt4087032"
   },
   {
+    "name": "Sesame Street",
+    "type": "series",
+    "imdb_id": "tt0063951"
+  },
+  {
     "name": "The Order",
     "type": "series",
     "imdb_id": "tt8295472"
@@ -38,11 +43,6 @@
     "name": "MINDHUNTER",
     "type": "series",
     "imdb_id": "tt5290382"
-  },
-  {
-    "name": "Sesame Street",
-    "type": "series",
-    "imdb_id": "tt0063951"
   },
   {
     "name": "JoJo's Bizarre Adventure",
@@ -60,19 +60,14 @@
     "imdb_id": "tt0458290"
   },
   {
-    "name": "The Body",
-    "type": "series",
-    "imdb_id": "tt8014982"
-  },
-  {
-    "name": "Orange Is the New Black",
-    "type": "series",
-    "imdb_id": "tt2372162"
-  },
-  {
     "name": "Lucifer",
     "type": "series",
     "imdb_id": "tt4052886"
+  },
+  {
+    "name": "The Body",
+    "type": "series",
+    "imdb_id": "tt8014982"
   },
   {
     "name": "The Loud House",
@@ -80,9 +75,19 @@
     "imdb_id": "tt4859164"
   },
   {
+    "name": "Orange Is the New Black",
+    "type": "series",
+    "imdb_id": "tt2372162"
+  },
+  {
     "name": "The Hunting Wives",
     "type": "series",
     "imdb_id": "tt31038430"
+  },
+  {
+    "name": "Trinity",
+    "type": "series",
+    "imdb_id": "tt37433759"
   },
   {
     "name": "Arrested Development",
@@ -93,10 +98,5 @@
     "name": "Squid Game",
     "type": "series",
     "imdb_id": "tt10919420"
-  },
-  {
-    "name": "House of Cards",
-    "type": "series",
-    "imdb_id": "tt1856010"
   }
 ]

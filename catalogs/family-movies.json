@@ -5,14 +5,14 @@
     "imdb_id": "tt14413964"
   },
   {
-    "name": "La venganza del Charro Negro",
-    "type": "movie",
-    "imdb_id": "tt37959568"
-  },
-  {
     "name": "Hexed",
     "type": "movie",
     "imdb_id": "tt38077943"
+  },
+  {
+    "name": "La venganza del Charro Negro",
+    "type": "movie",
+    "imdb_id": "tt37959568"
   },
   {
     "name": "Home Alone",
@@ -35,29 +35,19 @@
     "imdb_id": "tt1756855"
   },
   {
-    "name": "Coraline",
-    "type": "movie",
-    "imdb_id": "tt0327597"
-  },
-  {
     "name": "Home Alone 2: Lost in New York",
     "type": "movie",
     "imdb_id": "tt0104431"
   },
   {
+    "name": "Coraline",
+    "type": "movie",
+    "imdb_id": "tt0327597"
+  },
+  {
     "name": "How the Grinch Stole Christmas",
     "type": "movie",
     "imdb_id": "tt0170016"
-  },
-  {
-    "name": "Minions & Monsters",
-    "type": "movie",
-    "imdb_id": "tt32890033"
-  },
-  {
-    "name": "Moana",
-    "type": "movie",
-    "imdb_id": "tt27419466"
   },
   {
     "name": "Zootopia 2",
@@ -68,6 +58,11 @@
     "name": "Toy Story",
     "type": "movie",
     "imdb_id": "tt0114709"
+  },
+  {
+    "name": "Minions & Monsters",
+    "type": "movie",
+    "imdb_id": "tt32890033"
   },
   {
     "name": "The Super Mario Galaxy Movie",
@@ -85,18 +80,23 @@
     "imdb_id": "tt2321555"
   },
   {
+    "name": "Moana",
+    "type": "movie",
+    "imdb_id": "tt27419466"
+  },
+  {
     "name": "The Lion King",
     "type": "movie",
     "imdb_id": "tt0110357"
   },
   {
-    "name": "Alvin and the Chipmunks: The Squeakquel",
-    "type": "movie",
-    "imdb_id": "tt1231580"
-  },
-  {
     "name": "The Grinch",
     "type": "movie",
     "imdb_id": "tt2709692"
+  },
+  {
+    "name": "Shrek",
+    "type": "movie",
+    "imdb_id": "tt0126029"
   }
 ]

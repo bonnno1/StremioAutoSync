@@ -10,9 +10,9 @@
     "imdb_id": "tt0436992"
   },
   {
-    "name": "Strike Back",
+    "name": "Doraemon",
     "type": "series",
-    "imdb_id": "tt1492179"
+    "imdb_id": "tt4083422"
   },
   {
     "name": "Pokémon",
@@ -20,14 +20,14 @@
     "imdb_id": "tt0168366"
   },
   {
+    "name": "Strike Back",
+    "type": "series",
+    "imdb_id": "tt1492179"
+  },
+  {
     "name": "The Legend of Korra",
     "type": "series",
     "imdb_id": "tt1695360"
-  },
-  {
-    "name": "Doraemon",
-    "type": "series",
-    "imdb_id": "tt4083422"
   },
   {
     "name": "Person of Interest",
@@ -38,11 +38,6 @@
     "name": "Xena: Warrior Princess",
     "type": "series",
     "imdb_id": "tt0112230"
-  },
-  {
-    "name": "Baywatch",
-    "type": "series",
-    "imdb_id": "tt0096542"
   },
   {
     "name": "NCIS",
@@ -65,6 +60,11 @@
     "imdb_id": "tt0988824"
   },
   {
+    "name": "Baywatch",
+    "type": "series",
+    "imdb_id": "tt0096542"
+  },
+  {
     "name": "Ninja Boy Rantaro",
     "type": "series",
     "imdb_id": "tt0306365"
@@ -75,28 +75,28 @@
     "imdb_id": "tt0944947"
   },
   {
-    "name": "One Piece",
-    "type": "series",
-    "imdb_id": "tt0388629"
-  },
-  {
     "name": "Teen Titans Go!",
     "type": "series",
     "imdb_id": "tt2771780"
   },
   {
-    "name": "Sítio do Picapau Amarelo",
+    "name": "Bleach",
     "type": "series",
-    "imdb_id": "tt0294196"
-  },
-  {
-    "name": "Reacher",
-    "type": "series",
-    "imdb_id": "tt9288030"
+    "imdb_id": "tt0434665"
   },
   {
     "name": "Doctor Who",
     "type": "series",
     "imdb_id": "tt0056751"
+  },
+  {
+    "name": "One Piece",
+    "type": "series",
+    "imdb_id": "tt0388629"
+  },
+  {
+    "name": "Reacher",
+    "type": "series",
+    "imdb_id": "tt9288030"
   }
 ]
