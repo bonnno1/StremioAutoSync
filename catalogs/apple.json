@@ -10,6 +10,11 @@
     "imdb_id": "tt10986410"
   },
   {
+    "name": "Bad Monkey",
+    "type": "series",
+    "imdb_id": "tt15203646"
+  },
+  {
     "name": "Silo",
     "type": "series",
     "imdb_id": "tt14688458"
@@ -20,24 +25,24 @@
     "imdb_id": "tt7772588"
   },
   {
-    "name": "Nocturne",
-    "type": "series",
-    "imdb_id": "tt26598805"
-  },
-  {
     "name": "Severance",
     "type": "series",
     "imdb_id": "tt11280740"
   },
   {
+    "name": "Nocturne",
+    "type": "series",
+    "imdb_id": "tt26598805"
+  },
+  {
+    "name": "Widow's Bay",
+    "type": "series",
+    "imdb_id": "tt33332385"
+  },
+  {
     "name": "The Morning Show",
     "type": "series",
     "imdb_id": "tt7203552"
-  },
-  {
-    "name": "12 12 12",
-    "type": "series",
-    "imdb_id": "tt32375763"
   },
   {
     "name": "Stick",
@@ -55,6 +60,11 @@
     "imdb_id": "tt19231492"
   },
   {
+    "name": "12 12 12",
+    "type": "series",
+    "imdb_id": "tt32375763"
+  },
+  {
     "name": "Shrinking",
     "type": "series",
     "imdb_id": "tt15677150"
@@ -70,19 +80,14 @@
     "imdb_id": "tt9737326"
   },
   {
-    "name": "Monarch: Legacy of Monsters",
-    "type": "series",
-    "imdb_id": "tt17220216"
-  },
-  {
-    "name": "Widow's Bay",
-    "type": "series",
-    "imdb_id": "tt33332385"
-  },
-  {
     "name": "Carpool Karaoke: The Series",
     "type": "series",
     "imdb_id": "tt6396082"
+  },
+  {
+    "name": "Monarch: Legacy of Monsters",
+    "type": "series",
+    "imdb_id": "tt17220216"
   },
   {
     "name": "Your Friends & Neighbors",
@@ -93,10 +98,5 @@
     "name": "Loot",
     "type": "series",
     "imdb_id": "tt14271498"
-  },
-  {
-    "name": "Truth Be Told",
-    "type": "series",
-    "imdb_id": "tt7821582"
   }
 ]
