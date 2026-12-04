@@ -45,14 +45,19 @@
     "imdb_id": "tt1756855"
   },
   {
+    "name": "Zootopia 2",
+    "type": "movie",
+    "imdb_id": "tt26443597"
+  },
+  {
     "name": "How the Grinch Stole Christmas",
     "type": "movie",
     "imdb_id": "tt0170016"
   },
   {
-    "name": "Zootopia 2",
+    "name": "Minions & Monsters",
     "type": "movie",
-    "imdb_id": "tt26443597"
+    "imdb_id": "tt32890033"
   },
   {
     "name": "Toy Story",
@@ -65,29 +70,9 @@
     "imdb_id": "tt2321555"
   },
   {
-    "name": "Minions & Monsters",
-    "type": "movie",
-    "imdb_id": "tt32890033"
-  },
-  {
     "name": "The Lion King",
     "type": "movie",
     "imdb_id": "tt0110357"
-  },
-  {
-    "name": "Coraline",
-    "type": "movie",
-    "imdb_id": "tt0327597"
-  },
-  {
-    "name": "Moana",
-    "type": "movie",
-    "imdb_id": "tt27419466"
-  },
-  {
-    "name": "Inside Out",
-    "type": "movie",
-    "imdb_id": "tt2096673"
   },
   {
     "name": "Zootopia",
@@ -95,8 +80,23 @@
     "imdb_id": "tt2948356"
   },
   {
+    "name": "The Super Mario Galaxy Movie",
+    "type": "movie",
+    "imdb_id": "tt28650488"
+  },
+  {
+    "name": "The Grinch",
+    "type": "movie",
+    "imdb_id": "tt2709692"
+  },
+  {
     "name": "Coco",
     "type": "movie",
     "imdb_id": "tt2380307"
+  },
+  {
+    "name": "Shrek",
+    "type": "movie",
+    "imdb_id": "tt0126029"
   }
 ]

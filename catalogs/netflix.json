@@ -5,14 +5,14 @@
     "imdb_id": "tt5071412"
   },
   {
-    "name": "The Last Kingdom",
-    "type": "series",
-    "imdb_id": "tt4179452"
-  },
-  {
     "name": "Locke & Key",
     "type": "series",
     "imdb_id": "tt3007572"
+  },
+  {
+    "name": "The Last Kingdom",
+    "type": "series",
+    "imdb_id": "tt4179452"
   },
   {
     "name": "Black Mirror",
@@ -40,11 +40,6 @@
     "imdb_id": "tt0063951"
   },
   {
-    "name": "The Crown",
-    "type": "series",
-    "imdb_id": "tt4786824"
-  },
-  {
     "name": "JoJo's Bizarre Adventure",
     "type": "series",
     "imdb_id": "tt2359704"
@@ -55,14 +50,14 @@
     "imdb_id": "tt4574334"
   },
   {
-    "name": "Trinity",
-    "type": "series",
-    "imdb_id": "tt37433759"
-  },
-  {
     "name": "Star Wars: The Clone Wars",
     "type": "series",
     "imdb_id": "tt0458290"
+  },
+  {
+    "name": "Trinity",
+    "type": "series",
+    "imdb_id": "tt37433759"
   },
   {
     "name": "Lucifer",
@@ -75,14 +70,19 @@
     "imdb_id": "tt4859164"
   },
   {
+    "name": "The Body",
+    "type": "series",
+    "imdb_id": "tt8014982"
+  },
+  {
     "name": "The Hunting Wives",
     "type": "series",
     "imdb_id": "tt31038430"
   },
   {
-    "name": "The Body",
+    "name": "The Crown",
     "type": "series",
-    "imdb_id": "tt8014982"
+    "imdb_id": "tt4786824"
   },
   {
     "name": "Orange Is the New Black",
@@ -95,8 +95,8 @@
     "imdb_id": "tt22325164"
   },
   {
-    "name": "Arrested Development",
+    "name": "The Witcher",
     "type": "series",
-    "imdb_id": "tt0367279"
+    "imdb_id": "tt5180504"
   }
 ]

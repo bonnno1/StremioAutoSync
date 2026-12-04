@@ -10,11 +10,6 @@
     "imdb_id": "tt0436992"
   },
   {
-    "name": "The Last Kingdom",
-    "type": "series",
-    "imdb_id": "tt4179452"
-  },
-  {
     "name": "Pokémon",
     "type": "series",
     "imdb_id": "tt0168366"
@@ -25,9 +20,9 @@
     "imdb_id": "tt4083422"
   },
   {
-    "name": "NCIS",
+    "name": "The Last Kingdom",
     "type": "series",
-    "imdb_id": "tt0364845"
+    "imdb_id": "tt4179452"
   },
   {
     "name": "Naruto Shippūden",
@@ -40,19 +35,19 @@
     "imdb_id": "tt0156214"
   },
   {
+    "name": "NCIS",
+    "type": "series",
+    "imdb_id": "tt0364845"
+  },
+  {
     "name": "C.I.D.",
     "type": "series",
     "imdb_id": "tt0401916"
   },
   {
-    "name": "The Legend of Korra",
+    "name": "Wakfu",
     "type": "series",
-    "imdb_id": "tt1695360"
-  },
-  {
-    "name": "Xena: Warrior Princess",
-    "type": "series",
-    "imdb_id": "tt0112230"
+    "imdb_id": "tt1807824"
   },
   {
     "name": "One Piece",
@@ -70,24 +65,9 @@
     "imdb_id": "tt0944947"
   },
   {
-    "name": "Teen Titans Go!",
-    "type": "series",
-    "imdb_id": "tt2771780"
-  },
-  {
     "name": "Doctor Who",
     "type": "series",
     "imdb_id": "tt0056751"
-  },
-  {
-    "name": "Sítio do Picapau Amarelo",
-    "type": "series",
-    "imdb_id": "tt0294196"
-  },
-  {
-    "name": "WWE NXT",
-    "type": "series",
-    "imdb_id": "tt1601141"
   },
   {
     "name": "Bleach",
@@ -95,8 +75,28 @@
     "imdb_id": "tt0434665"
   },
   {
-    "name": "Person of Interest",
+    "name": "Teen Titans Go!",
     "type": "series",
-    "imdb_id": "tt1839578"
+    "imdb_id": "tt2771780"
+  },
+  {
+    "name": "Teenage Mutant Ninja Turtles",
+    "type": "series",
+    "imdb_id": "tt1877889"
+  },
+  {
+    "name": "WWE NXT",
+    "type": "series",
+    "imdb_id": "tt1601141"
+  },
+  {
+    "name": "Sítio do Picapau Amarelo",
+    "type": "series",
+    "imdb_id": "tt0294196"
+  },
+  {
+    "name": "Xena: Warrior Princess",
+    "type": "series",
+    "imdb_id": "tt0112230"
   }
 ]
