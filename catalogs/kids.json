@@ -15,11 +15,6 @@
     "imdb_id": "tt0063951"
   },
   {
-    "name": "Teenage Mutant Ninja Turtles",
-    "type": "series",
-    "imdb_id": "tt1877889"
-  },
-  {
     "name": "Sítio do Picapau Amarelo",
     "type": "series",
     "imdb_id": "tt0294196"
@@ -30,19 +25,24 @@
     "imdb_id": "tt0069576"
   },
   {
+    "name": "Teenage Mutant Ninja Turtles",
+    "type": "series",
+    "imdb_id": "tt1877889"
+  },
+  {
     "name": "PAW Patrol",
     "type": "series",
     "imdb_id": "tt3121722"
   },
   {
-    "name": "Duel Masters",
-    "type": "series",
-    "imdb_id": "tt0404597"
-  },
-  {
     "name": "Miraculous: Tales of Ladybug & Cat Noir",
     "type": "series",
     "imdb_id": "tt2580046"
+  },
+  {
+    "name": "Xou da Xuxa",
+    "type": "series",
+    "imdb_id": "tt0294228"
   },
   {
     "name": "Rugrats",
@@ -60,24 +60,9 @@
     "imdb_id": "tt0149528"
   },
   {
-    "name": "Xou da Xuxa",
+    "name": "Duel Masters",
     "type": "series",
-    "imdb_id": "tt0294228"
-  },
-  {
-    "name": "Ninjago: Masters of Spinjitzu",
-    "type": "series",
-    "imdb_id": "tt1871731"
-  },
-  {
-    "name": "New Looney Tunes",
-    "type": "series",
-    "imdb_id": "tt4558858"
-  },
-  {
-    "name": "My Little Pony: Friendship Is Magic",
-    "type": "series",
-    "imdb_id": "tt1751105"
+    "imdb_id": "tt0404597"
   },
   {
     "name": "Pokémon Horizons",
@@ -85,9 +70,24 @@
     "imdb_id": "tt26692417"
   },
   {
+    "name": "Ninjago: Masters of Spinjitzu",
+    "type": "series",
+    "imdb_id": "tt1871731"
+  },
+  {
+    "name": "My Little Pony: Friendship Is Magic",
+    "type": "series",
+    "imdb_id": "tt1751105"
+  },
+  {
     "name": "Chiikawa",
     "type": "series",
     "imdb_id": "tt26997679"
+  },
+  {
+    "name": "New Looney Tunes",
+    "type": "series",
+    "imdb_id": "tt4558858"
   },
   {
     "name": "The Fairly OddParents",

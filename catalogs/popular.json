@@ -1,38 +1,8 @@
 [
   {
-    "name": "Breaking Bad",
-    "type": "series",
-    "imdb_id": "tt0903747"
-  },
-  {
     "name": "The Lord of the Rings: The Rings of Power",
     "type": "series",
     "imdb_id": "tt7631058"
-  },
-  {
-    "name": "The Gilded Age",
-    "type": "series",
-    "imdb_id": "tt4406178"
-  },
-  {
-    "name": "The West Wing",
-    "type": "series",
-    "imdb_id": "tt0200276"
-  },
-  {
-    "name": "Doctor Who",
-    "type": "series",
-    "imdb_id": "tt0436992"
-  },
-  {
-    "name": "Grey's Anatomy",
-    "type": "series",
-    "imdb_id": "tt0413573"
-  },
-  {
-    "name": "New Girl",
-    "type": "series",
-    "imdb_id": "tt1826940"
   },
   {
     "name": "Criminal Minds",
@@ -40,14 +10,9 @@
     "imdb_id": "tt0452046"
   },
   {
-    "name": "It's Always Sunny in Philadelphia",
+    "name": "Doctor Who",
     "type": "series",
-    "imdb_id": "tt0472954"
-  },
-  {
-    "name": "The Wire",
-    "type": "series",
-    "imdb_id": "tt0306414"
+    "imdb_id": "tt0436992"
   },
   {
     "name": "Two and a Half Men",
@@ -60,24 +25,9 @@
     "imdb_id": "tt1844624"
   },
   {
-    "name": "The Vampire Diaries",
-    "type": "series",
-    "imdb_id": "tt1405406"
-  },
-  {
     "name": "The Rookie",
     "type": "series",
     "imdb_id": "tt7587890"
-  },
-  {
-    "name": "Call the Midwife",
-    "type": "series",
-    "imdb_id": "tt1983079"
-  },
-  {
-    "name": "Modern Family",
-    "type": "series",
-    "imdb_id": "tt1442437"
   },
   {
     "name": "The Office",
@@ -85,9 +35,49 @@
     "imdb_id": "tt0386676"
   },
   {
-    "name": "The Bear",
+    "name": "The Simpsons",
     "type": "series",
-    "imdb_id": "tt14452776"
+    "imdb_id": "tt0096697"
+  },
+  {
+    "name": "Grey's Anatomy",
+    "type": "series",
+    "imdb_id": "tt0413573"
+  },
+  {
+    "name": "The Vampire Diaries",
+    "type": "series",
+    "imdb_id": "tt1405406"
+  },
+  {
+    "name": "Breaking Bad",
+    "type": "series",
+    "imdb_id": "tt0903747"
+  },
+  {
+    "name": "Slow Horses",
+    "type": "series",
+    "imdb_id": "tt5875444"
+  },
+  {
+    "name": "It's Always Sunny in Philadelphia",
+    "type": "series",
+    "imdb_id": "tt0472954"
+  },
+  {
+    "name": "Watch What Happens Live with Andy Cohen",
+    "type": "series",
+    "imdb_id": "tt2057880"
+  },
+  {
+    "name": "The West Wing",
+    "type": "series",
+    "imdb_id": "tt0200276"
+  },
+  {
+    "name": "The Gilded Age",
+    "type": "series",
+    "imdb_id": "tt4406178"
   },
   {
     "name": "Ozark",
@@ -95,8 +85,18 @@
     "imdb_id": "tt5071412"
   },
   {
-    "name": "Slow Horses",
+    "name": "Modern Family",
     "type": "series",
-    "imdb_id": "tt5875444"
+    "imdb_id": "tt1442437"
+  },
+  {
+    "name": "New Girl",
+    "type": "series",
+    "imdb_id": "tt1826940"
+  },
+  {
+    "name": "Pokémon",
+    "type": "series",
+    "imdb_id": "tt0168366"
   }
 ]

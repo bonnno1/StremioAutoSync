@@ -20,16 +20,6 @@
     "imdb_id": "tt4083422"
   },
   {
-    "name": "The Last Kingdom",
-    "type": "series",
-    "imdb_id": "tt4179452"
-  },
-  {
-    "name": "Naruto Shippūden",
-    "type": "series",
-    "imdb_id": "tt0988824"
-  },
-  {
     "name": "Kamen Rider",
     "type": "series",
     "imdb_id": "tt0156214"
@@ -40,14 +30,19 @@
     "imdb_id": "tt0364845"
   },
   {
+    "name": "Naruto Shippūden",
+    "type": "series",
+    "imdb_id": "tt0988824"
+  },
+  {
+    "name": "The Last Kingdom",
+    "type": "series",
+    "imdb_id": "tt4179452"
+  },
+  {
     "name": "C.I.D.",
     "type": "series",
     "imdb_id": "tt0401916"
-  },
-  {
-    "name": "Wakfu",
-    "type": "series",
-    "imdb_id": "tt1807824"
   },
   {
     "name": "One Piece",
@@ -55,19 +50,14 @@
     "imdb_id": "tt0388629"
   },
   {
-    "name": "Ninja Boy Rantaro",
-    "type": "series",
-    "imdb_id": "tt0306365"
-  },
-  {
     "name": "Game of Thrones",
     "type": "series",
     "imdb_id": "tt0944947"
   },
   {
-    "name": "Doctor Who",
+    "name": "Ninja Boy Rantaro",
     "type": "series",
-    "imdb_id": "tt0056751"
+    "imdb_id": "tt0306365"
   },
   {
     "name": "Bleach",
@@ -75,14 +65,14 @@
     "imdb_id": "tt0434665"
   },
   {
+    "name": "Doctor Who",
+    "type": "series",
+    "imdb_id": "tt0056751"
+  },
+  {
     "name": "Teen Titans Go!",
     "type": "series",
     "imdb_id": "tt2771780"
-  },
-  {
-    "name": "Teenage Mutant Ninja Turtles",
-    "type": "series",
-    "imdb_id": "tt1877889"
   },
   {
     "name": "WWE NXT",
@@ -90,13 +80,23 @@
     "imdb_id": "tt1601141"
   },
   {
+    "name": "Hawaii Five-0",
+    "type": "series",
+    "imdb_id": "tt1600194"
+  },
+  {
     "name": "Sítio do Picapau Amarelo",
     "type": "series",
     "imdb_id": "tt0294196"
   },
   {
-    "name": "Xena: Warrior Princess",
+    "name": "Reacher",
     "type": "series",
-    "imdb_id": "tt0112230"
+    "imdb_id": "tt9288030"
+  },
+  {
+    "name": "Smallville",
+    "type": "series",
+    "imdb_id": "tt0279600"
   }
 ]
