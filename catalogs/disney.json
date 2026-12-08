@@ -60,11 +60,6 @@
     "imdb_id": "tt9253284"
   },
   {
-    "name": "WandaVision",
-    "type": "series",
-    "imdb_id": "tt9140560"
-  },
-  {
     "name": "Star Wars: The Bad Batch",
     "type": "series",
     "imdb_id": "tt12708542"
@@ -75,9 +70,19 @@
     "imdb_id": "tt13622982"
   },
   {
+    "name": "WandaVision",
+    "type": "series",
+    "imdb_id": "tt9140560"
+  },
+  {
     "name": "Moon Knight",
     "type": "series",
     "imdb_id": "tt10234724"
+  },
+  {
+    "name": "Monsters at Work",
+    "type": "series",
+    "imdb_id": "tt8610082"
   },
   {
     "name": "Hawkeye",
@@ -88,10 +93,5 @@
     "name": "X-Men '97",
     "type": "series",
     "imdb_id": "tt16026746"
-  },
-  {
-    "name": "Vitória",
-    "type": "series",
-    "imdb_id": "tt36272837"
   }
 ]

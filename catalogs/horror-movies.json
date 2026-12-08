@@ -40,11 +40,6 @@
     "imdb_id": "tt26657236"
   },
   {
-    "name": "Apocalypse Z: New World",
-    "type": "movie",
-    "imdb_id": "tt37522541"
-  },
-  {
     "name": "X",
     "type": "movie",
     "imdb_id": "tt13560574"
@@ -55,14 +50,9 @@
     "imdb_id": "tt0078748"
   },
   {
-    "name": "Insidious: Out of the Further",
+    "name": "Apocalypse Z: New World",
     "type": "movie",
-    "imdb_id": "tt32393988"
-  },
-  {
-    "name": "Weapons",
-    "type": "movie",
-    "imdb_id": "tt26581740"
+    "imdb_id": "tt37522541"
   },
   {
     "name": "Buddy",
@@ -75,19 +65,14 @@
     "imdb_id": "tt31193180"
   },
   {
-    "name": "Beware Boiúna",
+    "name": "Insidious: Out of the Further",
     "type": "movie",
-    "imdb_id": "tt10377864"
+    "imdb_id": "tt32393988"
   },
   {
-    "name": "Godzilla Minus One",
+    "name": "The Shining",
     "type": "movie",
-    "imdb_id": "tt23289160"
-  },
-  {
-    "name": "Coraline",
-    "type": "movie",
-    "imdb_id": "tt0327597"
+    "imdb_id": "tt0081505"
   },
   {
     "name": "Colony",
@@ -95,8 +80,23 @@
     "imdb_id": "tt34385135"
   },
   {
-    "name": "La venganza del Charro Negro",
+    "name": "Coraline",
     "type": "movie",
-    "imdb_id": "tt37959568"
+    "imdb_id": "tt0327597"
+  },
+  {
+    "name": "Get Out",
+    "type": "movie",
+    "imdb_id": "tt5052448"
+  },
+  {
+    "name": "Weapons",
+    "type": "movie",
+    "imdb_id": "tt26581740"
+  },
+  {
+    "name": "Godzilla Minus One",
+    "type": "movie",
+    "imdb_id": "tt23289160"
   }
 ]

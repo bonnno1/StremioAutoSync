@@ -20,14 +20,14 @@
     "imdb_id": "tt1190634"
   },
   {
-    "name": "Blade Runner 2099",
-    "type": "series",
-    "imdb_id": "tt18224594"
-  },
-  {
     "name": "Vikings",
     "type": "series",
     "imdb_id": "tt2306299"
+  },
+  {
+    "name": "Blade Runner 2099",
+    "type": "series",
+    "imdb_id": "tt18224594"
   },
   {
     "name": "INVINCIBLE",
@@ -40,19 +40,14 @@
     "imdb_id": "tt3230854"
   },
   {
-    "name": "Panchayat",
-    "type": "series",
-    "imdb_id": "tt12004706"
-  },
-  {
     "name": "Bosch",
     "type": "series",
     "imdb_id": "tt3502248"
   },
   {
-    "name": "The Terminal List",
+    "name": "Panchayat",
     "type": "series",
-    "imdb_id": "tt11743610"
+    "imdb_id": "tt12004706"
   },
   {
     "name": "Gen V",
@@ -60,24 +55,29 @@
     "imdb_id": "tt13159924"
   },
   {
+    "name": "The Terminal List",
+    "type": "series",
+    "imdb_id": "tt11743610"
+  },
+  {
     "name": "The Summer I Turned Pretty",
     "type": "series",
     "imdb_id": "tt14016500"
   },
   {
-    "name": "The Devil's Hour",
+    "name": "The Marvelous Mrs. Maisel",
     "type": "series",
-    "imdb_id": "tt14379784"
-  },
-  {
-    "name": "Fallout",
-    "type": "series",
-    "imdb_id": "tt12637874"
+    "imdb_id": "tt5788792"
   },
   {
     "name": "The Legend of Vox Machina",
     "type": "series",
     "imdb_id": "tt11247158"
+  },
+  {
+    "name": "Fallout",
+    "type": "series",
+    "imdb_id": "tt12637874"
   },
   {
     "name": "The Man in the High Castle",
@@ -90,8 +90,8 @@
     "imdb_id": "tt5057054"
   },
   {
-    "name": "The Marvelous Mrs. Maisel",
+    "name": "The Devil's Hour",
     "type": "series",
-    "imdb_id": "tt5788792"
+    "imdb_id": "tt14379784"
   }
 ]
