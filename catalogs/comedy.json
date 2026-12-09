@@ -5,14 +5,19 @@
     "imdb_id": "tt0096697"
   },
   {
+    "name": "Watch What Happens Live with Andy Cohen",
+    "type": "series",
+    "imdb_id": "tt2057880"
+  },
+  {
     "name": "The Rookie",
     "type": "series",
     "imdb_id": "tt7587890"
   },
   {
-    "name": "Watch What Happens Live with Andy Cohen",
+    "name": "The Office",
     "type": "series",
-    "imdb_id": "tt2057880"
+    "imdb_id": "tt0386676"
   },
   {
     "name": "Two and a Half Men",
@@ -20,9 +25,14 @@
     "imdb_id": "tt0369179"
   },
   {
-    "name": "The Office",
+    "name": "The Tonight Show Starring Jimmy Fallon",
     "type": "series",
-    "imdb_id": "tt0386676"
+    "imdb_id": "tt3444938"
+  },
+  {
+    "name": "Running Man",
+    "type": "series",
+    "imdb_id": "tt2185037"
   },
   {
     "name": "It's Always Sunny in Philadelphia",
@@ -35,29 +45,9 @@
     "imdb_id": "tt1442437"
   },
   {
-    "name": "Running Man",
-    "type": "series",
-    "imdb_id": "tt2185037"
-  },
-  {
     "name": "New Girl",
     "type": "series",
     "imdb_id": "tt1826940"
-  },
-  {
-    "name": "The Tonight Show Starring Jimmy Fallon",
-    "type": "series",
-    "imdb_id": "tt3444938"
-  },
-  {
-    "name": "Doraemon",
-    "type": "series",
-    "imdb_id": "tt4083422"
-  },
-  {
-    "name": "3rd Rock from the Sun",
-    "type": "series",
-    "imdb_id": "tt0115082"
   },
   {
     "name": "The Daily Show",
@@ -65,9 +55,9 @@
     "imdb_id": "tt0115147"
   },
   {
-    "name": "Late Show with David Letterman",
+    "name": "Doraemon",
     "type": "series",
-    "imdb_id": "tt0106053"
+    "imdb_id": "tt4083422"
   },
   {
     "name": "The Late Show with Stephen Colbert",
@@ -75,14 +65,14 @@
     "imdb_id": "tt3697842"
   },
   {
+    "name": "Late Show with David Letterman",
+    "type": "series",
+    "imdb_id": "tt0106053"
+  },
+  {
     "name": "Late Night with Seth Meyers",
     "type": "series",
     "imdb_id": "tt3513388"
-  },
-  {
-    "name": "How I Met Your Mother",
-    "type": "series",
-    "imdb_id": "tt0460649"
   },
   {
     "name": "Family Guy",
@@ -90,9 +80,19 @@
     "imdb_id": "tt0182576"
   },
   {
-    "name": "The Bear",
+    "name": "3rd Rock from the Sun",
     "type": "series",
-    "imdb_id": "tt14452776"
+    "imdb_id": "tt0115082"
+  },
+  {
+    "name": "Infinite Challenge",
+    "type": "series",
+    "imdb_id": "tt4546568"
+  },
+  {
+    "name": "How I Met Your Mother",
+    "type": "series",
+    "imdb_id": "tt0460649"
   },
   {
     "name": "Young Hearts",

@@ -1,8 +1,18 @@
 [
   {
+    "name": "Only Murders in the Building",
+    "type": "series",
+    "imdb_id": "tt11691774"
+  },
+  {
     "name": "Signal",
     "type": "series",
     "imdb_id": "tt5332206"
+  },
+  {
+    "name": "Harry Potter",
+    "type": "series",
+    "imdb_id": "tt13918446"
   },
   {
     "name": "Trinity",
@@ -25,6 +35,11 @@
     "imdb_id": "tt33043892"
   },
   {
+    "name": "The Lord of the Rings: The Rings of Power",
+    "type": "series",
+    "imdb_id": "tt7631058"
+  },
+  {
     "name": "Pride and Prejudice",
     "type": "series",
     "imdb_id": "tt36475261"
@@ -35,24 +50,14 @@
     "imdb_id": "tt8014982"
   },
   {
-    "name": "The Lord of the Rings: The Rings of Power",
+    "name": "Strike",
     "type": "series",
-    "imdb_id": "tt7631058"
+    "imdb_id": "tt4276618"
   },
   {
-    "name": "VisionQuest",
+    "name": "MobLand",
     "type": "series",
-    "imdb_id": "tt23112594"
-  },
-  {
-    "name": "The Devil's Hour",
-    "type": "series",
-    "imdb_id": "tt14379784"
-  },
-  {
-    "name": "Gift",
-    "type": "series",
-    "imdb_id": "tt47963072"
+    "imdb_id": "tt31510819"
   },
   {
     "name": "Bad Monkey",
@@ -60,9 +65,9 @@
     "imdb_id": "tt15203646"
   },
   {
-    "name": "JoJo's Bizarre Adventure",
+    "name": "VisionQuest",
     "type": "series",
-    "imdb_id": "tt2359704"
+    "imdb_id": "tt23112594"
   },
   {
     "name": "One Piece",
@@ -70,19 +75,14 @@
     "imdb_id": "tt0388629"
   },
   {
-    "name": "Tulsa King",
+    "name": "Black Clover",
     "type": "series",
-    "imdb_id": "tt16358384"
+    "imdb_id": "tt7441658"
   },
   {
-    "name": "Harry Potter",
+    "name": "Percy Jackson and the Olympians",
     "type": "series",
-    "imdb_id": "tt13918446"
-  },
-  {
-    "name": "South Park",
-    "type": "series",
-    "imdb_id": "tt0121955"
+    "imdb_id": "tt12324366"
   },
   {
     "name": "The Chosen",
@@ -90,13 +90,13 @@
     "imdb_id": "tt5622316"
   },
   {
-    "name": "Fool Night",
+    "name": "Gift",
     "type": "series",
-    "imdb_id": "tt43613803"
+    "imdb_id": "tt47963072"
   },
   {
-    "name": "The Simpsons",
+    "name": "12 12 12",
     "type": "series",
-    "imdb_id": "tt0096697"
+    "imdb_id": "tt32375763"
   }
 ]

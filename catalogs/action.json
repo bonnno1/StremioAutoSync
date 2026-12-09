@@ -1,5 +1,15 @@
 [
   {
+    "name": "Stranger Things",
+    "type": "series",
+    "imdb_id": "tt4574334"
+  },
+  {
+    "name": "The Walking Dead",
+    "type": "series",
+    "imdb_id": "tt1520211"
+  },
+  {
     "name": "The Lord of the Rings: The Rings of Power",
     "type": "series",
     "imdb_id": "tt7631058"
@@ -18,6 +28,11 @@
     "name": "Pokémon",
     "type": "series",
     "imdb_id": "tt0168366"
+  },
+  {
+    "name": "Kuruluş Osman",
+    "type": "series",
+    "imdb_id": "tt11093718"
   },
   {
     "name": "Kamen Rider",
@@ -40,14 +55,14 @@
     "imdb_id": "tt4179452"
   },
   {
-    "name": "Naruto Shippūden",
-    "type": "series",
-    "imdb_id": "tt0988824"
-  },
-  {
     "name": "Game of Thrones",
     "type": "series",
     "imdb_id": "tt0944947"
+  },
+  {
+    "name": "Naruto Shippūden",
+    "type": "series",
+    "imdb_id": "tt0988824"
   },
   {
     "name": "Doctor Who",
@@ -55,29 +70,9 @@
     "imdb_id": "tt0056751"
   },
   {
-    "name": "One Piece",
-    "type": "series",
-    "imdb_id": "tt0388629"
-  },
-  {
     "name": "Bleach",
     "type": "series",
     "imdb_id": "tt0434665"
-  },
-  {
-    "name": "The Walking Dead",
-    "type": "series",
-    "imdb_id": "tt1520211"
-  },
-  {
-    "name": "Ninja Boy Rantaro",
-    "type": "series",
-    "imdb_id": "tt0306365"
-  },
-  {
-    "name": "Teen Titans Go!",
-    "type": "series",
-    "imdb_id": "tt2771780"
   },
   {
     "name": "Hawaii Five-0",
@@ -85,18 +80,23 @@
     "imdb_id": "tt1600194"
   },
   {
+    "name": "Ninja Boy Rantaro",
+    "type": "series",
+    "imdb_id": "tt0306365"
+  },
+  {
+    "name": "One Piece",
+    "type": "series",
+    "imdb_id": "tt0388629"
+  },
+  {
     "name": "WWE NXT",
     "type": "series",
     "imdb_id": "tt1601141"
   },
   {
-    "name": "Smallville",
+    "name": "Teen Titans Go!",
     "type": "series",
-    "imdb_id": "tt0279600"
-  },
-  {
-    "name": "Miraculous: Tales of Ladybug & Cat Noir",
-    "type": "series",
-    "imdb_id": "tt2580046"
+    "imdb_id": "tt2771780"
   }
 ]

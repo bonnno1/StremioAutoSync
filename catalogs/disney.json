@@ -30,14 +30,14 @@
     "imdb_id": "tt10168312"
   },
   {
-    "name": "Rivals",
-    "type": "series",
-    "imdb_id": "tt21906238"
-  },
-  {
     "name": "The Mandalorian",
     "type": "series",
     "imdb_id": "tt8111088"
+  },
+  {
+    "name": "Rivals",
+    "type": "series",
+    "imdb_id": "tt21906238"
   },
   {
     "name": "VisionQuest",
@@ -45,9 +45,9 @@
     "imdb_id": "tt23112594"
   },
   {
-    "name": "Sin senos sí hay paraíso",
+    "name": "Andor",
     "type": "series",
-    "imdb_id": "tt5676412"
+    "imdb_id": "tt9253284"
   },
   {
     "name": "Daredevil: Born Again",
@@ -55,9 +55,9 @@
     "imdb_id": "tt18923754"
   },
   {
-    "name": "Andor",
+    "name": "Sin senos sí hay paraíso",
     "type": "series",
-    "imdb_id": "tt9253284"
+    "imdb_id": "tt5676412"
   },
   {
     "name": "Star Wars: The Bad Batch",
@@ -75,9 +75,9 @@
     "imdb_id": "tt9140560"
   },
   {
-    "name": "Moon Knight",
+    "name": "Star Wars: Young Jedi Adventures",
     "type": "series",
-    "imdb_id": "tt10234724"
+    "imdb_id": "tt20674124"
   },
   {
     "name": "Monsters at Work",
@@ -85,13 +85,18 @@
     "imdb_id": "tt8610082"
   },
   {
-    "name": "Hawkeye",
+    "name": "Vitória",
     "type": "series",
-    "imdb_id": "tt10160804"
+    "imdb_id": "tt36272837"
   },
   {
     "name": "X-Men '97",
     "type": "series",
     "imdb_id": "tt16026746"
+  },
+  {
+    "name": "Hawkeye",
+    "type": "series",
+    "imdb_id": "tt10160804"
   }
 ]

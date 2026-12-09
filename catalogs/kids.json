@@ -20,9 +20,14 @@
     "imdb_id": "tt2580046"
   },
   {
-    "name": "Doraemon",
+    "name": "Duel Masters",
     "type": "series",
-    "imdb_id": "tt0069576"
+    "imdb_id": "tt0404597"
+  },
+  {
+    "name": "Doc McStuffins",
+    "type": "series",
+    "imdb_id": "tt1710295"
   },
   {
     "name": "Sítio do Picapau Amarelo",
@@ -30,9 +35,9 @@
     "imdb_id": "tt0294196"
   },
   {
-    "name": "Teenage Mutant Ninja Turtles",
+    "name": "Doraemon",
     "type": "series",
-    "imdb_id": "tt1877889"
+    "imdb_id": "tt0069576"
   },
   {
     "name": "PAW Patrol",
@@ -40,24 +45,14 @@
     "imdb_id": "tt3121722"
   },
   {
-    "name": "Rugrats",
-    "type": "series",
-    "imdb_id": "tt0101188"
-  },
-  {
-    "name": "Duel Masters",
-    "type": "series",
-    "imdb_id": "tt0404597"
-  },
-  {
     "name": "Ninjago: Masters of Spinjitzu",
     "type": "series",
     "imdb_id": "tt1871731"
   },
   {
-    "name": "Peppa Pig",
+    "name": "Teenage Mutant Ninja Turtles",
     "type": "series",
-    "imdb_id": "tt0426769"
+    "imdb_id": "tt1877889"
   },
   {
     "name": "Xou da Xuxa",
@@ -65,9 +60,14 @@
     "imdb_id": "tt0294228"
   },
   {
-    "name": "Sítio do Picapau Amarelo",
+    "name": "Peppa Pig",
     "type": "series",
-    "imdb_id": "tt0149528"
+    "imdb_id": "tt0426769"
+  },
+  {
+    "name": "Rugrats",
+    "type": "series",
+    "imdb_id": "tt0101188"
   },
   {
     "name": "Pokémon Horizons",
@@ -80,18 +80,23 @@
     "imdb_id": "tt1751105"
   },
   {
+    "name": "Sítio do Picapau Amarelo",
+    "type": "series",
+    "imdb_id": "tt0149528"
+  },
+  {
     "name": "Chiikawa",
     "type": "series",
     "imdb_id": "tt26997679"
   },
   {
+    "name": "New Looney Tunes",
+    "type": "series",
+    "imdb_id": "tt4558858"
+  },
+  {
     "name": "Super Wings",
     "type": "series",
     "imdb_id": "tt3600266"
-  },
-  {
-    "name": "GG Bond",
-    "type": "series",
-    "imdb_id": "tt24191416"
   }
 ]

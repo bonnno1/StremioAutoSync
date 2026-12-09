@@ -1,13 +1,13 @@
 [
   {
+    "name": "Stranger Things",
+    "type": "series",
+    "imdb_id": "tt4574334"
+  },
+  {
     "name": "Ozark",
     "type": "series",
     "imdb_id": "tt5071412"
-  },
-  {
-    "name": "Locke & Key",
-    "type": "series",
-    "imdb_id": "tt3007572"
   },
   {
     "name": "Raw",
@@ -15,14 +15,14 @@
     "imdb_id": "tt0185103"
   },
   {
+    "name": "Locke & Key",
+    "type": "series",
+    "imdb_id": "tt3007572"
+  },
+  {
     "name": "C.I.D.",
     "type": "series",
     "imdb_id": "tt0401916"
-  },
-  {
-    "name": "The Last Kingdom",
-    "type": "series",
-    "imdb_id": "tt4179452"
   },
   {
     "name": "Good Mythical Morning",
@@ -30,9 +30,9 @@
     "imdb_id": "tt4087032"
   },
   {
-    "name": "Black Mirror",
+    "name": "The Last Kingdom",
     "type": "series",
-    "imdb_id": "tt2085059"
+    "imdb_id": "tt4179452"
   },
   {
     "name": "Sesame Street",
@@ -40,14 +40,14 @@
     "imdb_id": "tt0063951"
   },
   {
+    "name": "Black Mirror",
+    "type": "series",
+    "imdb_id": "tt2085059"
+  },
+  {
     "name": "JoJo's Bizarre Adventure",
     "type": "series",
     "imdb_id": "tt2359704"
-  },
-  {
-    "name": "Stranger Things",
-    "type": "series",
-    "imdb_id": "tt4574334"
   },
   {
     "name": "Star Wars: The Clone Wars",
@@ -60,19 +60,14 @@
     "imdb_id": "tt4052886"
   },
   {
-    "name": "Trinity",
-    "type": "series",
-    "imdb_id": "tt37433759"
-  },
-  {
     "name": "The Crown",
     "type": "series",
     "imdb_id": "tt4786824"
   },
   {
-    "name": "The Loud House",
+    "name": "Trinity",
     "type": "series",
-    "imdb_id": "tt4859164"
+    "imdb_id": "tt37433759"
   },
   {
     "name": "Orange Is the New Black",
@@ -80,9 +75,19 @@
     "imdb_id": "tt2372162"
   },
   {
-    "name": "Squid Game",
+    "name": "The Loud House",
     "type": "series",
-    "imdb_id": "tt10919420"
+    "imdb_id": "tt4859164"
+  },
+  {
+    "name": "BoJack Horseman",
+    "type": "series",
+    "imdb_id": "tt3398228"
+  },
+  {
+    "name": "The Witcher",
+    "type": "series",
+    "imdb_id": "tt5180504"
   },
   {
     "name": "La promesa",
@@ -90,13 +95,8 @@
     "imdb_id": "tt22325164"
   },
   {
-    "name": "The Body",
+    "name": "Arrested Development",
     "type": "series",
-    "imdb_id": "tt8014982"
-  },
-  {
-    "name": "The Witcher",
-    "type": "series",
-    "imdb_id": "tt5180504"
+    "imdb_id": "tt0367279"
   }
 ]
