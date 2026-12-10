@@ -5,11 +5,6 @@
     "imdb_id": "tt4574334"
   },
   {
-    "name": "The Walking Dead",
-    "type": "series",
-    "imdb_id": "tt1520211"
-  },
-  {
     "name": "The Lord of the Rings: The Rings of Power",
     "type": "series",
     "imdb_id": "tt7631058"
@@ -18,6 +13,11 @@
     "name": "Doctor Who",
     "type": "series",
     "imdb_id": "tt0436992"
+  },
+  {
+    "name": "The Walking Dead",
+    "type": "series",
+    "imdb_id": "tt1520211"
   },
   {
     "name": "Doraemon",
@@ -30,9 +30,9 @@
     "imdb_id": "tt0168366"
   },
   {
-    "name": "Kuruluş Osman",
+    "name": "NCIS",
     "type": "series",
-    "imdb_id": "tt11093718"
+    "imdb_id": "tt0364845"
   },
   {
     "name": "Kamen Rider",
@@ -40,29 +40,9 @@
     "imdb_id": "tt0156214"
   },
   {
-    "name": "NCIS",
-    "type": "series",
-    "imdb_id": "tt0364845"
-  },
-  {
     "name": "C.I.D.",
     "type": "series",
     "imdb_id": "tt0401916"
-  },
-  {
-    "name": "The Last Kingdom",
-    "type": "series",
-    "imdb_id": "tt4179452"
-  },
-  {
-    "name": "Game of Thrones",
-    "type": "series",
-    "imdb_id": "tt0944947"
-  },
-  {
-    "name": "Naruto Shippūden",
-    "type": "series",
-    "imdb_id": "tt0988824"
   },
   {
     "name": "Doctor Who",
@@ -70,24 +50,9 @@
     "imdb_id": "tt0056751"
   },
   {
-    "name": "Bleach",
+    "name": "Game of Thrones",
     "type": "series",
-    "imdb_id": "tt0434665"
-  },
-  {
-    "name": "Hawaii Five-0",
-    "type": "series",
-    "imdb_id": "tt1600194"
-  },
-  {
-    "name": "Ninja Boy Rantaro",
-    "type": "series",
-    "imdb_id": "tt0306365"
-  },
-  {
-    "name": "One Piece",
-    "type": "series",
-    "imdb_id": "tt0388629"
+    "imdb_id": "tt0944947"
   },
   {
     "name": "WWE NXT",
@@ -95,8 +60,43 @@
     "imdb_id": "tt1601141"
   },
   {
+    "name": "Bleach",
+    "type": "series",
+    "imdb_id": "tt0434665"
+  },
+  {
+    "name": "Ninja Boy Rantaro",
+    "type": "series",
+    "imdb_id": "tt0306365"
+  },
+  {
+    "name": "Naruto Shippūden",
+    "type": "series",
+    "imdb_id": "tt0988824"
+  },
+  {
+    "name": "Hawaii Five-0",
+    "type": "series",
+    "imdb_id": "tt1600194"
+  },
+  {
     "name": "Teen Titans Go!",
     "type": "series",
     "imdb_id": "tt2771780"
+  },
+  {
+    "name": "Smallville",
+    "type": "series",
+    "imdb_id": "tt0279600"
+  },
+  {
+    "name": "NCIS: Los Angeles",
+    "type": "series",
+    "imdb_id": "tt1378167"
+  },
+  {
+    "name": "All Elite Wrestling: Dynamite",
+    "type": "series",
+    "imdb_id": "tt10691888"
   }
 ]

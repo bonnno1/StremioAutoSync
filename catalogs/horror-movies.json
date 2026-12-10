@@ -50,11 +50,6 @@
     "imdb_id": "tt13560574"
   },
   {
-    "name": "Buddy",
-    "type": "movie",
-    "imdb_id": "tt37281055"
-  },
-  {
     "name": "Apocalypse Z: New World",
     "type": "movie",
     "imdb_id": "tt37522541"
@@ -65,29 +60,14 @@
     "imdb_id": "tt31193180"
   },
   {
-    "name": "Insidious: Out of the Further",
+    "name": "Alien: Romulus",
     "type": "movie",
-    "imdb_id": "tt32393988"
+    "imdb_id": "tt18412256"
   },
   {
-    "name": "The Shining",
+    "name": "Buddy",
     "type": "movie",
-    "imdb_id": "tt0081505"
-  },
-  {
-    "name": "Weapons",
-    "type": "movie",
-    "imdb_id": "tt26581740"
-  },
-  {
-    "name": "Coraline",
-    "type": "movie",
-    "imdb_id": "tt0327597"
-  },
-  {
-    "name": "The Substance",
-    "type": "movie",
-    "imdb_id": "tt17526714"
+    "imdb_id": "tt37281055"
   },
   {
     "name": "Godzilla Minus One",
@@ -95,8 +75,28 @@
     "imdb_id": "tt23289160"
   },
   {
+    "name": "The Shining",
+    "type": "movie",
+    "imdb_id": "tt0081505"
+  },
+  {
+    "name": "Coraline",
+    "type": "movie",
+    "imdb_id": "tt0327597"
+  },
+  {
     "name": "Colony",
     "type": "movie",
     "imdb_id": "tt34385135"
+  },
+  {
+    "name": "The Substance",
+    "type": "movie",
+    "imdb_id": "tt17526714"
+  },
+  {
+    "name": "Jaws",
+    "type": "movie",
+    "imdb_id": "tt0073195"
   }
 ]

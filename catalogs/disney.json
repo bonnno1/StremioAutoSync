@@ -1,13 +1,13 @@
 [
   {
-    "name": "The Remarried Empress",
-    "type": "series",
-    "imdb_id": "tt39325975"
-  },
-  {
     "name": "Dancing with the Stars",
     "type": "series",
     "imdb_id": "tt0463398"
+  },
+  {
+    "name": "The Remarried Empress",
+    "type": "series",
+    "imdb_id": "tt39325975"
   },
   {
     "name": "Star Wars: The Clone Wars",
@@ -45,6 +45,11 @@
     "imdb_id": "tt23112594"
   },
   {
+    "name": "Sin senos sí hay paraíso",
+    "type": "series",
+    "imdb_id": "tt5676412"
+  },
+  {
     "name": "Andor",
     "type": "series",
     "imdb_id": "tt9253284"
@@ -55,9 +60,9 @@
     "imdb_id": "tt18923754"
   },
   {
-    "name": "Sin senos sí hay paraíso",
+    "name": "Star Wars: Visions",
     "type": "series",
-    "imdb_id": "tt5676412"
+    "imdb_id": "tt13622982"
   },
   {
     "name": "Star Wars: The Bad Batch",
@@ -65,29 +70,14 @@
     "imdb_id": "tt12708542"
   },
   {
-    "name": "Star Wars: Visions",
+    "name": "Vitória",
     "type": "series",
-    "imdb_id": "tt13622982"
-  },
-  {
-    "name": "WandaVision",
-    "type": "series",
-    "imdb_id": "tt9140560"
+    "imdb_id": "tt36272837"
   },
   {
     "name": "Star Wars: Young Jedi Adventures",
     "type": "series",
     "imdb_id": "tt20674124"
-  },
-  {
-    "name": "Monsters at Work",
-    "type": "series",
-    "imdb_id": "tt8610082"
-  },
-  {
-    "name": "Vitória",
-    "type": "series",
-    "imdb_id": "tt36272837"
   },
   {
     "name": "X-Men '97",
@@ -98,5 +88,10 @@
     "name": "Hawkeye",
     "type": "series",
     "imdb_id": "tt10160804"
+  },
+  {
+    "name": "Monsters at Work",
+    "type": "series",
+    "imdb_id": "tt8610082"
   }
 ]

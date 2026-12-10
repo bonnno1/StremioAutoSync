@@ -5,29 +5,14 @@
     "imdb_id": "tt4083422"
   },
   {
-    "name": "Sesame Street",
-    "type": "series",
-    "imdb_id": "tt0063951"
-  },
-  {
     "name": "Ninja Boy Rantaro",
     "type": "series",
     "imdb_id": "tt0306365"
   },
   {
-    "name": "Miraculous: Tales of Ladybug & Cat Noir",
+    "name": "Sesame Street",
     "type": "series",
-    "imdb_id": "tt2580046"
-  },
-  {
-    "name": "Duel Masters",
-    "type": "series",
-    "imdb_id": "tt0404597"
-  },
-  {
-    "name": "Doc McStuffins",
-    "type": "series",
-    "imdb_id": "tt1710295"
+    "imdb_id": "tt0063951"
   },
   {
     "name": "Sítio do Picapau Amarelo",
@@ -45,14 +30,9 @@
     "imdb_id": "tt3121722"
   },
   {
-    "name": "Ninjago: Masters of Spinjitzu",
+    "name": "Miraculous: Tales of Ladybug & Cat Noir",
     "type": "series",
-    "imdb_id": "tt1871731"
-  },
-  {
-    "name": "Teenage Mutant Ninja Turtles",
-    "type": "series",
-    "imdb_id": "tt1877889"
+    "imdb_id": "tt2580046"
   },
   {
     "name": "Xou da Xuxa",
@@ -60,14 +40,34 @@
     "imdb_id": "tt0294228"
   },
   {
+    "name": "Rugrats",
+    "type": "series",
+    "imdb_id": "tt0101188"
+  },
+  {
+    "name": "Ninjago: Masters of Spinjitzu",
+    "type": "series",
+    "imdb_id": "tt1871731"
+  },
+  {
     "name": "Peppa Pig",
     "type": "series",
     "imdb_id": "tt0426769"
   },
   {
-    "name": "Rugrats",
+    "name": "Duel Masters",
     "type": "series",
-    "imdb_id": "tt0101188"
+    "imdb_id": "tt0404597"
+  },
+  {
+    "name": "Sítio do Picapau Amarelo",
+    "type": "series",
+    "imdb_id": "tt0149528"
+  },
+  {
+    "name": "Teenage Mutant Ninja Turtles",
+    "type": "series",
+    "imdb_id": "tt1877889"
   },
   {
     "name": "Pokémon Horizons",
@@ -80,23 +80,23 @@
     "imdb_id": "tt1751105"
   },
   {
-    "name": "Sítio do Picapau Amarelo",
-    "type": "series",
-    "imdb_id": "tt0149528"
-  },
-  {
-    "name": "Chiikawa",
-    "type": "series",
-    "imdb_id": "tt26997679"
-  },
-  {
     "name": "New Looney Tunes",
     "type": "series",
     "imdb_id": "tt4558858"
   },
   {
+    "name": "The Fairly OddParents",
+    "type": "series",
+    "imdb_id": "tt0235918"
+  },
+  {
     "name": "Super Wings",
     "type": "series",
     "imdb_id": "tt3600266"
+  },
+  {
+    "name": "The Powerpuff Girls",
+    "type": "series",
+    "imdb_id": "tt0175058"
   }
 ]
