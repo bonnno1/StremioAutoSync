@@ -1,23 +1,13 @@
 [
   {
-    "name": "The Simpsons",
-    "type": "series",
-    "imdb_id": "tt0096697"
-  },
-  {
     "name": "Watch What Happens Live with Andy Cohen",
     "type": "series",
     "imdb_id": "tt2057880"
   },
   {
-    "name": "The Rookie",
+    "name": "The Simpsons",
     "type": "series",
-    "imdb_id": "tt7587890"
-  },
-  {
-    "name": "The Tonight Show Starring Jimmy Fallon",
-    "type": "series",
-    "imdb_id": "tt3444938"
+    "imdb_id": "tt0096697"
   },
   {
     "name": "Running Man",
@@ -25,14 +15,9 @@
     "imdb_id": "tt2185037"
   },
   {
-    "name": "The Office",
+    "name": "The Tonight Show Starring Jimmy Fallon",
     "type": "series",
-    "imdb_id": "tt0386676"
-  },
-  {
-    "name": "Two and a Half Men",
-    "type": "series",
-    "imdb_id": "tt0369179"
+    "imdb_id": "tt3444938"
   },
   {
     "name": "The Daily Show",
@@ -40,19 +25,9 @@
     "imdb_id": "tt0115147"
   },
   {
-    "name": "Late Night with Seth Meyers",
-    "type": "series",
-    "imdb_id": "tt3513388"
-  },
-  {
     "name": "Doraemon",
     "type": "series",
     "imdb_id": "tt4083422"
-  },
-  {
-    "name": "Late Show with David Letterman",
-    "type": "series",
-    "imdb_id": "tt0106053"
   },
   {
     "name": "The Late Show with Stephen Colbert",
@@ -60,19 +35,19 @@
     "imdb_id": "tt3697842"
   },
   {
-    "name": "Modern Family",
+    "name": "Late Night with Seth Meyers",
     "type": "series",
-    "imdb_id": "tt1442437"
+    "imdb_id": "tt3513388"
   },
   {
-    "name": "Family Guy",
+    "name": "Late Show with David Letterman",
     "type": "series",
-    "imdb_id": "tt0182576"
+    "imdb_id": "tt0106053"
   },
   {
-    "name": "It's Always Sunny in Philadelphia",
+    "name": "The Rookie",
     "type": "series",
-    "imdb_id": "tt0472954"
+    "imdb_id": "tt7587890"
   },
   {
     "name": "Young Hearts",
@@ -80,9 +55,19 @@
     "imdb_id": "tt0144724"
   },
   {
-    "name": "New Girl",
+    "name": "The Office",
     "type": "series",
-    "imdb_id": "tt1826940"
+    "imdb_id": "tt0386676"
+  },
+  {
+    "name": "Family Guy",
+    "type": "series",
+    "imdb_id": "tt0182576"
+  },
+  {
+    "name": "Two and a Half Men",
+    "type": "series",
+    "imdb_id": "tt0369179"
   },
   {
     "name": "Conan",
@@ -90,13 +75,28 @@
     "imdb_id": "tt1637574"
   },
   {
-    "name": "How I Met Your Mother",
+    "name": "Modern Family",
     "type": "series",
-    "imdb_id": "tt0460649"
+    "imdb_id": "tt1442437"
   },
   {
     "name": "Chibi Maruko-chan",
     "type": "series",
     "imdb_id": "tt0220204"
+  },
+  {
+    "name": "Infinite Challenge",
+    "type": "series",
+    "imdb_id": "tt4546568"
+  },
+  {
+    "name": "Men on a Mission",
+    "type": "series",
+    "imdb_id": "tt5247622"
+  },
+  {
+    "name": "The Late Late Show with Craig Ferguson",
+    "type": "series",
+    "imdb_id": "tt0437729"
   }
 ]

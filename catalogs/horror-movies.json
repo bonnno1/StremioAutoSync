@@ -20,14 +20,14 @@
     "imdb_id": "tt37287335"
   },
   {
-    "name": "Other Mommy",
-    "type": "movie",
-    "imdb_id": "tt36586020"
-  },
-  {
     "name": "Godzilla Minus Zero",
     "type": "movie",
     "imdb_id": "tt34384661"
+  },
+  {
+    "name": "Other Mommy",
+    "type": "movie",
+    "imdb_id": "tt36586020"
   },
   {
     "name": "Breeder",
@@ -50,34 +50,9 @@
     "imdb_id": "tt13560574"
   },
   {
-    "name": "Apocalypse Z: New World",
-    "type": "movie",
-    "imdb_id": "tt37522541"
-  },
-  {
     "name": "Sinners",
     "type": "movie",
     "imdb_id": "tt31193180"
-  },
-  {
-    "name": "Alien: Romulus",
-    "type": "movie",
-    "imdb_id": "tt18412256"
-  },
-  {
-    "name": "Buddy",
-    "type": "movie",
-    "imdb_id": "tt37281055"
-  },
-  {
-    "name": "Godzilla Minus One",
-    "type": "movie",
-    "imdb_id": "tt23289160"
-  },
-  {
-    "name": "The Shining",
-    "type": "movie",
-    "imdb_id": "tt0081505"
   },
   {
     "name": "Coraline",
@@ -85,9 +60,29 @@
     "imdb_id": "tt0327597"
   },
   {
-    "name": "Colony",
+    "name": "Apocalypse Z: New World",
     "type": "movie",
-    "imdb_id": "tt34385135"
+    "imdb_id": "tt37522541"
+  },
+  {
+    "name": "The Shining",
+    "type": "movie",
+    "imdb_id": "tt0081505"
+  },
+  {
+    "name": "Godzilla Minus One",
+    "type": "movie",
+    "imdb_id": "tt23289160"
+  },
+  {
+    "name": "Buddy",
+    "type": "movie",
+    "imdb_id": "tt37281055"
+  },
+  {
+    "name": "Get Out",
+    "type": "movie",
+    "imdb_id": "tt5052448"
   },
   {
     "name": "The Substance",
@@ -98,5 +93,10 @@
     "name": "Jaws",
     "type": "movie",
     "imdb_id": "tt0073195"
+  },
+  {
+    "name": "Insidious: Out of the Further",
+    "type": "movie",
+    "imdb_id": "tt32393988"
   }
 ]
