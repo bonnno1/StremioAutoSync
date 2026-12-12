@@ -20,11 +20,6 @@
     "imdb_id": "tt8883922"
   },
   {
-    "name": "The View",
-    "type": "series",
-    "imdb_id": "tt0123366"
-  },
-  {
     "name": "Jeopardy!",
     "type": "series",
     "imdb_id": "tt0159881"
@@ -35,9 +30,19 @@
     "imdb_id": "tt13392064"
   },
   {
+    "name": "The View",
+    "type": "series",
+    "imdb_id": "tt0123366"
+  },
+  {
     "name": "Home Alone",
     "type": "series",
     "imdb_id": "tt7997010"
+  },
+  {
+    "name": "Tulsa King",
+    "type": "series",
+    "imdb_id": "tt16358384"
   },
   {
     "name": "LIVE with Kelly and Mark",
@@ -48,11 +53,6 @@
     "name": "The Graham Norton Show",
     "type": "series",
     "imdb_id": "tt0924651"
-  },
-  {
-    "name": "Tulsa King",
-    "type": "series",
-    "imdb_id": "tt16358384"
   },
   {
     "name": "Quotidien",
@@ -75,9 +75,14 @@
     "imdb_id": "tt1533783"
   },
   {
-    "name": "25 Words or Less",
+    "name": "Secret Lives",
     "type": "series",
-    "imdb_id": "tt8689502"
+    "imdb_id": "tt0185819"
+  },
+  {
+    "name": "Critical Role",
+    "type": "series",
+    "imdb_id": "tt4834232"
   },
   {
     "name": "WWE Friday Night SmackDown",
@@ -93,10 +98,5 @@
     "name": "Ulice",
     "type": "series",
     "imdb_id": "tt0484918"
-  },
-  {
-    "name": "Secret Lives",
-    "type": "series",
-    "imdb_id": "tt0185819"
   }
 ]

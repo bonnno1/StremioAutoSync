@@ -30,11 +30,6 @@
     "imdb_id": "tt36586020"
   },
   {
-    "name": "Breeder",
-    "type": "movie",
-    "imdb_id": "tt9213874"
-  },
-  {
     "name": "Backrooms",
     "type": "movie",
     "imdb_id": "tt26657236"
@@ -45,9 +40,19 @@
     "imdb_id": "tt0078748"
   },
   {
+    "name": "Breeder",
+    "type": "movie",
+    "imdb_id": "tt9213874"
+  },
+  {
     "name": "X",
     "type": "movie",
     "imdb_id": "tt13560574"
+  },
+  {
+    "name": "Inherit",
+    "type": "movie",
+    "imdb_id": "tt36948856"
   },
   {
     "name": "Sinners",
@@ -55,19 +60,19 @@
     "imdb_id": "tt31193180"
   },
   {
+    "name": "The Shining",
+    "type": "movie",
+    "imdb_id": "tt0081505"
+  },
+  {
     "name": "Coraline",
     "type": "movie",
     "imdb_id": "tt0327597"
   },
   {
-    "name": "Apocalypse Z: New World",
+    "name": "The Substance",
     "type": "movie",
-    "imdb_id": "tt37522541"
-  },
-  {
-    "name": "The Shining",
-    "type": "movie",
-    "imdb_id": "tt0081505"
+    "imdb_id": "tt17526714"
   },
   {
     "name": "Godzilla Minus One",
@@ -85,18 +90,13 @@
     "imdb_id": "tt5052448"
   },
   {
-    "name": "The Substance",
-    "type": "movie",
-    "imdb_id": "tt17526714"
-  },
-  {
     "name": "Jaws",
     "type": "movie",
     "imdb_id": "tt0073195"
   },
   {
-    "name": "Insidious: Out of the Further",
+    "name": "Apocalypse Z: New World",
     "type": "movie",
-    "imdb_id": "tt32393988"
+    "imdb_id": "tt37522541"
   }
 ]

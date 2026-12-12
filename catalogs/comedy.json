@@ -5,14 +5,14 @@
     "imdb_id": "tt2057880"
   },
   {
-    "name": "The Simpsons",
-    "type": "series",
-    "imdb_id": "tt0096697"
-  },
-  {
     "name": "Running Man",
     "type": "series",
     "imdb_id": "tt2185037"
+  },
+  {
+    "name": "The Simpsons",
+    "type": "series",
+    "imdb_id": "tt0096697"
   },
   {
     "name": "The Tonight Show Starring Jimmy Fallon",
@@ -30,9 +30,9 @@
     "imdb_id": "tt4083422"
   },
   {
-    "name": "The Late Show with Stephen Colbert",
+    "name": "Late Show with David Letterman",
     "type": "series",
-    "imdb_id": "tt3697842"
+    "imdb_id": "tt0106053"
   },
   {
     "name": "Late Night with Seth Meyers",
@@ -40,14 +40,9 @@
     "imdb_id": "tt3513388"
   },
   {
-    "name": "Late Show with David Letterman",
+    "name": "The Late Show with Stephen Colbert",
     "type": "series",
-    "imdb_id": "tt0106053"
-  },
-  {
-    "name": "The Rookie",
-    "type": "series",
-    "imdb_id": "tt7587890"
+    "imdb_id": "tt3697842"
   },
   {
     "name": "Young Hearts",
@@ -55,39 +50,14 @@
     "imdb_id": "tt0144724"
   },
   {
-    "name": "The Office",
-    "type": "series",
-    "imdb_id": "tt0386676"
-  },
-  {
     "name": "Family Guy",
     "type": "series",
     "imdb_id": "tt0182576"
   },
   {
-    "name": "Two and a Half Men",
+    "name": "The Rookie",
     "type": "series",
-    "imdb_id": "tt0369179"
-  },
-  {
-    "name": "Conan",
-    "type": "series",
-    "imdb_id": "tt1637574"
-  },
-  {
-    "name": "Modern Family",
-    "type": "series",
-    "imdb_id": "tt1442437"
-  },
-  {
-    "name": "Chibi Maruko-chan",
-    "type": "series",
-    "imdb_id": "tt0220204"
-  },
-  {
-    "name": "Infinite Challenge",
-    "type": "series",
-    "imdb_id": "tt4546568"
+    "imdb_id": "tt7587890"
   },
   {
     "name": "Men on a Mission",
@@ -95,8 +65,38 @@
     "imdb_id": "tt5247622"
   },
   {
+    "name": "Conan",
+    "type": "series",
+    "imdb_id": "tt1637574"
+  },
+  {
+    "name": "Infinite Challenge",
+    "type": "series",
+    "imdb_id": "tt4546568"
+  },
+  {
+    "name": "Chibi Maruko-chan",
+    "type": "series",
+    "imdb_id": "tt0220204"
+  },
+  {
+    "name": "The Office",
+    "type": "series",
+    "imdb_id": "tt0386676"
+  },
+  {
+    "name": "Good Mythical Morning",
+    "type": "series",
+    "imdb_id": "tt4087032"
+  },
+  {
     "name": "The Late Late Show with Craig Ferguson",
     "type": "series",
     "imdb_id": "tt0437729"
+  },
+  {
+    "name": "American Dad!",
+    "type": "series",
+    "imdb_id": "tt0397306"
   }
 ]

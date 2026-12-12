@@ -20,14 +20,14 @@
     "imdb_id": "tt4087032"
   },
   {
-    "name": "Ozark",
-    "type": "series",
-    "imdb_id": "tt5071412"
-  },
-  {
     "name": "Sesame Street",
     "type": "series",
     "imdb_id": "tt0063951"
+  },
+  {
+    "name": "The Crown",
+    "type": "series",
+    "imdb_id": "tt4786824"
   },
   {
     "name": "JoJo's Bizarre Adventure",
@@ -40,24 +40,14 @@
     "imdb_id": "tt0458290"
   },
   {
-    "name": "Black Mirror",
-    "type": "series",
-    "imdb_id": "tt2085059"
-  },
-  {
-    "name": "Locke & Key",
-    "type": "series",
-    "imdb_id": "tt3007572"
-  },
-  {
     "name": "Lucifer",
     "type": "series",
     "imdb_id": "tt4052886"
   },
   {
-    "name": "The Crown",
+    "name": "BLUE EYE SAMURAI",
     "type": "series",
-    "imdb_id": "tt4786824"
+    "imdb_id": "tt13309742"
   },
   {
     "name": "The Loud House",
@@ -70,14 +60,19 @@
     "imdb_id": "tt2372162"
   },
   {
-    "name": "BoJack Horseman",
-    "type": "series",
-    "imdb_id": "tt3398228"
-  },
-  {
     "name": "La promesa",
     "type": "series",
     "imdb_id": "tt22325164"
+  },
+  {
+    "name": "Black Mirror",
+    "type": "series",
+    "imdb_id": "tt2085059"
+  },
+  {
+    "name": "BoJack Horseman",
+    "type": "series",
+    "imdb_id": "tt3398228"
   },
   {
     "name": "Arrested Development",
@@ -85,18 +80,23 @@
     "imdb_id": "tt0367279"
   },
   {
-    "name": "House of Cards",
+    "name": "LEGO Ninjago: Dragons Rising",
     "type": "series",
-    "imdb_id": "tt1856010"
+    "imdb_id": "tt27502465"
   },
   {
-    "name": "Big Mouth",
+    "name": "The Body",
     "type": "series",
-    "imdb_id": "tt6524350"
+    "imdb_id": "tt8014982"
   },
   {
     "name": "The Witcher",
     "type": "series",
     "imdb_id": "tt5180504"
+  },
+  {
+    "name": "Squid Game",
+    "type": "series",
+    "imdb_id": "tt10919420"
   }
 ]

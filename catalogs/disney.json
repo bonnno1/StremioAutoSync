@@ -35,19 +35,24 @@
     "imdb_id": "tt5676412"
   },
   {
-    "name": "Rivals",
-    "type": "series",
-    "imdb_id": "tt21906238"
-  },
-  {
     "name": "VisionQuest",
     "type": "series",
     "imdb_id": "tt23112594"
   },
   {
+    "name": "Rivals",
+    "type": "series",
+    "imdb_id": "tt21906238"
+  },
+  {
     "name": "Andor",
     "type": "series",
     "imdb_id": "tt9253284"
+  },
+  {
+    "name": "The Remarried Empress",
+    "type": "series",
+    "imdb_id": "tt39325975"
   },
   {
     "name": "Daredevil: Born Again",
@@ -60,9 +65,9 @@
     "imdb_id": "tt36272837"
   },
   {
-    "name": "The Remarried Empress",
+    "name": "Star Wars: Visions",
     "type": "series",
-    "imdb_id": "tt39325975"
+    "imdb_id": "tt13622982"
   },
   {
     "name": "Star Wars: The Bad Batch",
@@ -70,9 +75,9 @@
     "imdb_id": "tt12708542"
   },
   {
-    "name": "Star Wars: Visions",
+    "name": "X-Men '97",
     "type": "series",
-    "imdb_id": "tt13622982"
+    "imdb_id": "tt16026746"
   },
   {
     "name": "WandaVision",
@@ -88,10 +93,5 @@
     "name": "Hawkeye",
     "type": "series",
     "imdb_id": "tt10160804"
-  },
-  {
-    "name": "X-Men '97",
-    "type": "series",
-    "imdb_id": "tt16026746"
   }
 ]
