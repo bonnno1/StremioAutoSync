@@ -5,6 +5,11 @@
     "imdb_id": "tt4083422"
   },
   {
+    "name": "Duel Masters",
+    "type": "series",
+    "imdb_id": "tt0404597"
+  },
+  {
     "name": "Sesame Street",
     "type": "series",
     "imdb_id": "tt0063951"
@@ -20,11 +25,6 @@
     "imdb_id": "tt0294196"
   },
   {
-    "name": "Doraemon",
-    "type": "series",
-    "imdb_id": "tt0069576"
-  },
-  {
     "name": "PAW Patrol",
     "type": "series",
     "imdb_id": "tt3121722"
@@ -35,19 +35,19 @@
     "imdb_id": "tt2580046"
   },
   {
-    "name": "Duel Masters",
+    "name": "Doraemon",
     "type": "series",
-    "imdb_id": "tt0404597"
-  },
-  {
-    "name": "Peppa Pig",
-    "type": "series",
-    "imdb_id": "tt0426769"
+    "imdb_id": "tt0069576"
   },
   {
     "name": "Rugrats",
     "type": "series",
     "imdb_id": "tt0101188"
+  },
+  {
+    "name": "Peppa Pig",
+    "type": "series",
+    "imdb_id": "tt0426769"
   },
   {
     "name": "Ninjago: Masters of Spinjitzu",
@@ -60,9 +60,9 @@
     "imdb_id": "tt0149528"
   },
   {
-    "name": "Xou da Xuxa",
+    "name": "My Little Pony: Friendship Is Magic",
     "type": "series",
-    "imdb_id": "tt0294228"
+    "imdb_id": "tt1751105"
   },
   {
     "name": "Pokémon Horizons",
@@ -70,14 +70,9 @@
     "imdb_id": "tt26692417"
   },
   {
-    "name": "My Little Pony: Friendship Is Magic",
+    "name": "Xou da Xuxa",
     "type": "series",
-    "imdb_id": "tt1751105"
-  },
-  {
-    "name": "New Looney Tunes",
-    "type": "series",
-    "imdb_id": "tt4558858"
+    "imdb_id": "tt0294228"
   },
   {
     "name": "The Fairly OddParents",
@@ -85,13 +80,13 @@
     "imdb_id": "tt0235918"
   },
   {
-    "name": "Super Wings",
+    "name": "New Looney Tunes",
     "type": "series",
-    "imdb_id": "tt3600266"
+    "imdb_id": "tt4558858"
   },
   {
-    "name": "Curious George",
+    "name": "GG Bond",
     "type": "series",
-    "imdb_id": "tt0449545"
+    "imdb_id": "tt24191416"
   }
 ]
