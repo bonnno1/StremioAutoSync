@@ -20,9 +20,9 @@
     "imdb_id": "tt6050846"
   },
   {
-    "name": "Frasier",
+    "name": "Ninja Boy Rantaro",
     "type": "series",
-    "imdb_id": "tt0106004"
+    "imdb_id": "tt0306365"
   },
   {
     "name": "Kyunki Saas Bhi Kabhi Bahu Thi",
@@ -30,9 +30,9 @@
     "imdb_id": "tt0278212"
   },
   {
-    "name": "Ninja Boy Rantaro",
+    "name": "Frasier",
     "type": "series",
-    "imdb_id": "tt0306365"
+    "imdb_id": "tt0106004"
   },
   {
     "name": "Teen Titans Go!",
@@ -40,14 +40,14 @@
     "imdb_id": "tt2771780"
   },
   {
-    "name": "Among Friends",
-    "type": "series",
-    "imdb_id": "tt0175383"
-  },
-  {
     "name": "Sítio do Picapau Amarelo",
     "type": "series",
     "imdb_id": "tt0294196"
+  },
+  {
+    "name": "Among Friends",
+    "type": "series",
+    "imdb_id": "tt0175383"
   },
   {
     "name": "Ulice",
@@ -65,6 +65,11 @@
     "imdb_id": "tt0069576"
   },
   {
+    "name": "Bharaghar",
+    "type": "series",
+    "imdb_id": "tt13829404"
+  },
+  {
     "name": "TV Animal Farm",
     "type": "series",
     "imdb_id": "tt25605188"
@@ -75,16 +80,6 @@
     "imdb_id": "tt0101188"
   },
   {
-    "name": "Ninjago: Masters of Spinjitzu",
-    "type": "series",
-    "imdb_id": "tt1871731"
-  },
-  {
-    "name": "Phineas and Ferb",
-    "type": "series",
-    "imdb_id": "tt0852863"
-  },
-  {
     "name": "Scènes de ménages",
     "type": "series",
     "imdb_id": "tt1533783"
@@ -93,5 +88,10 @@
     "name": "Kang's Family",
     "type": "series",
     "imdb_id": "tt7803586"
+  },
+  {
+    "name": "Phineas and Ferb",
+    "type": "series",
+    "imdb_id": "tt0852863"
   }
 ]

@@ -10,6 +10,11 @@
     "imdb_id": "tt4083422"
   },
   {
+    "name": "Kamen Rider",
+    "type": "series",
+    "imdb_id": "tt0156214"
+  },
+  {
     "name": "Stranger Things",
     "type": "series",
     "imdb_id": "tt4574334"
@@ -20,14 +25,14 @@
     "imdb_id": "tt1520211"
   },
   {
-    "name": "Kamen Rider",
-    "type": "series",
-    "imdb_id": "tt0156214"
-  },
-  {
     "name": "C.I.D.",
     "type": "series",
     "imdb_id": "tt0401916"
+  },
+  {
+    "name": "Duel Masters",
+    "type": "series",
+    "imdb_id": "tt0404597"
   },
   {
     "name": "Pokémon",
@@ -60,24 +65,9 @@
     "imdb_id": "tt2098220"
   },
   {
-    "name": "Duel Masters",
-    "type": "series",
-    "imdb_id": "tt0404597"
-  },
-  {
     "name": "NCIS: Los Angeles",
     "type": "series",
     "imdb_id": "tt1378167"
-  },
-  {
-    "name": "Doctor Who",
-    "type": "series",
-    "imdb_id": "tt0436992"
-  },
-  {
-    "name": "Smallville",
-    "type": "series",
-    "imdb_id": "tt0279600"
   },
   {
     "name": "Rick and Morty",
@@ -85,9 +75,19 @@
     "imdb_id": "tt2861424"
   },
   {
-    "name": "Hawaii Five-0",
+    "name": "Smallville",
     "type": "series",
-    "imdb_id": "tt1600194"
+    "imdb_id": "tt0279600"
+  },
+  {
+    "name": "Doctor Who",
+    "type": "series",
+    "imdb_id": "tt0436992"
+  },
+  {
+    "name": "Miraculous: Tales of Ladybug & Cat Noir",
+    "type": "series",
+    "imdb_id": "tt2580046"
   },
   {
     "name": "Teen Titans Go!",
@@ -95,8 +95,8 @@
     "imdb_id": "tt2771780"
   },
   {
-    "name": "WWE NXT",
+    "name": "Hawaii Five-0",
     "type": "series",
-    "imdb_id": "tt1601141"
+    "imdb_id": "tt1600194"
   }
 ]
