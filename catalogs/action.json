@@ -1,6 +1,6 @@
 [
   {
-    "name": "Esref Tek",
+    "name": "Eshref Tek",
     "type": "series",
     "imdb_id": "tt47723123"
   },
@@ -30,9 +30,9 @@
     "imdb_id": "tt0404597"
   },
   {
-    "name": "Ninja Boy Rantaro",
+    "name": "Pokémon",
     "type": "series",
-    "imdb_id": "tt0306365"
+    "imdb_id": "tt0168366"
   },
   {
     "name": "Game of Thrones",
@@ -40,9 +40,14 @@
     "imdb_id": "tt0944947"
   },
   {
-    "name": "Pokémon",
+    "name": "Ninja Boy Rantaro",
     "type": "series",
-    "imdb_id": "tt0168366"
+    "imdb_id": "tt0306365"
+  },
+  {
+    "name": "Rick and Morty",
+    "type": "series",
+    "imdb_id": "tt2861424"
   },
   {
     "name": "Doctor Who",
@@ -55,14 +60,9 @@
     "imdb_id": "tt0434665"
   },
   {
-    "name": "Rick and Morty",
+    "name": "Hunter x Hunter",
     "type": "series",
-    "imdb_id": "tt2861424"
-  },
-  {
-    "name": "Stranger Things",
-    "type": "series",
-    "imdb_id": "tt4574334"
+    "imdb_id": "tt2098220"
   },
   {
     "name": "Smallville",
@@ -70,14 +70,14 @@
     "imdb_id": "tt0279600"
   },
   {
-    "name": "Doctor Who",
-    "type": "series",
-    "imdb_id": "tt0436992"
-  },
-  {
     "name": "Sítio do Picapau Amarelo",
     "type": "series",
     "imdb_id": "tt0294196"
+  },
+  {
+    "name": "Doctor Who",
+    "type": "series",
+    "imdb_id": "tt0436992"
   },
   {
     "name": "NCIS: Los Angeles",
@@ -85,9 +85,9 @@
     "imdb_id": "tt1378167"
   },
   {
-    "name": "Hunter x Hunter",
+    "name": "Teen Titans Go!",
     "type": "series",
-    "imdb_id": "tt2098220"
+    "imdb_id": "tt2771780"
   },
   {
     "name": "Miraculous: Tales of Ladybug & Cat Noir",
@@ -95,8 +95,8 @@
     "imdb_id": "tt2580046"
   },
   {
-    "name": "The Walking Dead",
+    "name": "The Lord of the Rings: The Rings of Power",
     "type": "series",
-    "imdb_id": "tt1520211"
+    "imdb_id": "tt7631058"
   }
 ]

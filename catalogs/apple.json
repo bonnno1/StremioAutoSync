@@ -15,14 +15,14 @@
     "imdb_id": "tt14688458"
   },
   {
-    "name": "Ted Lasso",
-    "type": "series",
-    "imdb_id": "tt10986410"
-  },
-  {
     "name": "Bad Monkey",
     "type": "series",
     "imdb_id": "tt15203646"
+  },
+  {
+    "name": "Ted Lasso",
+    "type": "series",
+    "imdb_id": "tt10986410"
   },
   {
     "name": "For All Mankind",
@@ -30,14 +30,14 @@
     "imdb_id": "tt7772588"
   },
   {
-    "name": "Nocturne",
-    "type": "series",
-    "imdb_id": "tt26598805"
-  },
-  {
     "name": "Severance",
     "type": "series",
     "imdb_id": "tt11280740"
+  },
+  {
+    "name": "Nocturne",
+    "type": "series",
+    "imdb_id": "tt26598805"
   },
   {
     "name": "The Morning Show",
@@ -50,14 +50,14 @@
     "imdb_id": "tt0804484"
   },
   {
-    "name": "Stick",
-    "type": "series",
-    "imdb_id": "tt31710249"
-  },
-  {
     "name": "12 12 12",
     "type": "series",
     "imdb_id": "tt32375763"
+  },
+  {
+    "name": "Stick",
+    "type": "series",
+    "imdb_id": "tt31710249"
   },
   {
     "name": "Shrinking",
@@ -85,11 +85,6 @@
     "imdb_id": "tt19231492"
   },
   {
-    "name": "Carpool Karaoke: The Series",
-    "type": "series",
-    "imdb_id": "tt6396082"
-  },
-  {
     "name": "Widow's Bay",
     "type": "series",
     "imdb_id": "tt33332385"
@@ -98,5 +93,10 @@
     "name": "Mythic Quest",
     "type": "series",
     "imdb_id": "tt8879940"
+  },
+  {
+    "name": "Carpool Karaoke: The Series",
+    "type": "series",
+    "imdb_id": "tt6396082"
   }
 ]
