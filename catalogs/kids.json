@@ -5,14 +5,14 @@
     "imdb_id": "tt4083422"
   },
   {
-    "name": "Sesame Street",
-    "type": "series",
-    "imdb_id": "tt0063951"
-  },
-  {
     "name": "Duel Masters",
     "type": "series",
     "imdb_id": "tt0404597"
+  },
+  {
+    "name": "Sesame Street",
+    "type": "series",
+    "imdb_id": "tt0063951"
   },
   {
     "name": "Ninja Boy Rantaro",
@@ -20,14 +20,14 @@
     "imdb_id": "tt0306365"
   },
   {
-    "name": "Miraculous: Tales of Ladybug & Cat Noir",
-    "type": "series",
-    "imdb_id": "tt2580046"
-  },
-  {
     "name": "Sítio do Picapau Amarelo",
     "type": "series",
     "imdb_id": "tt0294196"
+  },
+  {
+    "name": "Miraculous: Tales of Ladybug & Cat Noir",
+    "type": "series",
+    "imdb_id": "tt2580046"
   },
   {
     "name": "PAW Patrol",
@@ -45,29 +45,14 @@
     "imdb_id": "tt0426769"
   },
   {
-    "name": "My Little Pony: Friendship Is Magic",
-    "type": "series",
-    "imdb_id": "tt1751105"
-  },
-  {
     "name": "Rugrats",
     "type": "series",
     "imdb_id": "tt0101188"
   },
   {
-    "name": "Ninjago: Masters of Spinjitzu",
+    "name": "My Little Pony: Friendship Is Magic",
     "type": "series",
-    "imdb_id": "tt1871731"
-  },
-  {
-    "name": "GG Bond",
-    "type": "series",
-    "imdb_id": "tt24191416"
-  },
-  {
-    "name": "Pokémon Horizons",
-    "type": "series",
-    "imdb_id": "tt26692417"
+    "imdb_id": "tt1751105"
   },
   {
     "name": "The Fairly OddParents",
@@ -80,18 +65,33 @@
     "imdb_id": "tt0149528"
   },
   {
-    "name": "Chiikawa",
+    "name": "Ninjago: Masters of Spinjitzu",
     "type": "series",
-    "imdb_id": "tt26997679"
+    "imdb_id": "tt1871731"
   },
   {
-    "name": "Super Wings",
+    "name": "Pokémon Horizons",
     "type": "series",
-    "imdb_id": "tt3600266"
+    "imdb_id": "tt26692417"
+  },
+  {
+    "name": "GG Bond",
+    "type": "series",
+    "imdb_id": "tt24191416"
   },
   {
     "name": "The Loud House",
     "type": "series",
     "imdb_id": "tt4859164"
+  },
+  {
+    "name": "Xou da Xuxa",
+    "type": "series",
+    "imdb_id": "tt0294228"
+  },
+  {
+    "name": "New Looney Tunes",
+    "type": "series",
+    "imdb_id": "tt4558858"
   }
 ]
