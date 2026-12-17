@@ -20,11 +20,6 @@
     "imdb_id": "tt3513388"
   },
   {
-    "name": "Radio Star",
-    "type": "series",
-    "imdb_id": "tt6283624"
-  },
-  {
     "name": "EastEnders",
     "type": "series",
     "imdb_id": "tt0088512"
@@ -40,24 +35,9 @@
     "imdb_id": "tt8883922"
   },
   {
-    "name": "AIBOU: Tokyo Detective Duo",
-    "type": "series",
-    "imdb_id": "tt1505970"
-  },
-  {
     "name": "Jeopardy!",
     "type": "series",
     "imdb_id": "tt0159881"
-  },
-  {
-    "name": "Ici tout commence",
-    "type": "series",
-    "imdb_id": "tt13392064"
-  },
-  {
-    "name": "Markus Lanz",
-    "type": "series",
-    "imdb_id": "tt1239083"
   },
   {
     "name": "The View",
@@ -65,14 +45,19 @@
     "imdb_id": "tt0123366"
   },
   {
+    "name": "Markus Lanz",
+    "type": "series",
+    "imdb_id": "tt1239083"
+  },
+  {
+    "name": "Ici tout commence",
+    "type": "series",
+    "imdb_id": "tt13392064"
+  },
+  {
     "name": "El hormiguero",
     "type": "series",
     "imdb_id": "tt0870872"
-  },
-  {
-    "name": "LIVE with Kelly and Mark",
-    "type": "series",
-    "imdb_id": "tt0096636"
   },
   {
     "name": "Jimmy Kimmel Live!",
@@ -80,14 +65,9 @@
     "imdb_id": "tt0320037"
   },
   {
-    "name": "Quotidien",
+    "name": "LIVE with Kelly and Mark",
     "type": "series",
-    "imdb_id": "tt6052530"
-  },
-  {
-    "name": "Survivor",
-    "type": "series",
-    "imdb_id": "tt0239195"
+    "imdb_id": "tt0096636"
   },
   {
     "name": "Ulice",
@@ -95,8 +75,28 @@
     "imdb_id": "tt0484918"
   },
   {
+    "name": "Quotidien",
+    "type": "series",
+    "imdb_id": "tt6052530"
+  },
+  {
     "name": "Scènes de ménages",
     "type": "series",
     "imdb_id": "tt1533783"
+  },
+  {
+    "name": "Diepe Waters",
+    "type": "series",
+    "imdb_id": "tt22491458"
+  },
+  {
+    "name": "Critical Role",
+    "type": "series",
+    "imdb_id": "tt4834232"
+  },
+  {
+    "name": "The Tamron Hall Show",
+    "type": "series",
+    "imdb_id": "tt9071818"
   }
 ]

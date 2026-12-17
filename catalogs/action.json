@@ -1,15 +1,5 @@
 [
   {
-    "name": "Eshref Tek",
-    "type": "series",
-    "imdb_id": "tt47723123"
-  },
-  {
-    "name": "NCIS",
-    "type": "series",
-    "imdb_id": "tt0364845"
-  },
-  {
     "name": "Doraemon",
     "type": "series",
     "imdb_id": "tt4083422"
@@ -20,19 +10,24 @@
     "imdb_id": "tt0156214"
   },
   {
+    "name": "NCIS",
+    "type": "series",
+    "imdb_id": "tt0364845"
+  },
+  {
     "name": "C.I.D.",
     "type": "series",
     "imdb_id": "tt0401916"
   },
   {
-    "name": "Duel Masters",
-    "type": "series",
-    "imdb_id": "tt0404597"
-  },
-  {
     "name": "Pokémon",
     "type": "series",
     "imdb_id": "tt0168366"
+  },
+  {
+    "name": "Duel Masters",
+    "type": "series",
+    "imdb_id": "tt0404597"
   },
   {
     "name": "Game of Thrones",
@@ -70,19 +65,24 @@
     "imdb_id": "tt0279600"
   },
   {
-    "name": "Sítio do Picapau Amarelo",
-    "type": "series",
-    "imdb_id": "tt0294196"
-  },
-  {
     "name": "Doctor Who",
     "type": "series",
     "imdb_id": "tt0436992"
   },
   {
+    "name": "Sítio do Picapau Amarelo",
+    "type": "series",
+    "imdb_id": "tt0294196"
+  },
+  {
     "name": "NCIS: Los Angeles",
     "type": "series",
     "imdb_id": "tt1378167"
+  },
+  {
+    "name": "Hawaii Five-0",
+    "type": "series",
+    "imdb_id": "tt1600194"
   },
   {
     "name": "Teen Titans Go!",
@@ -95,8 +95,8 @@
     "imdb_id": "tt2580046"
   },
   {
-    "name": "The Lord of the Rings: The Rings of Power",
+    "name": "S.W.A.T.",
     "type": "series",
-    "imdb_id": "tt7631058"
+    "imdb_id": "tt6111130"
   }
 ]
