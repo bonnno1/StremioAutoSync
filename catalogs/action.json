@@ -15,6 +15,11 @@
     "imdb_id": "tt0364845"
   },
   {
+    "name": "Vikings",
+    "type": "series",
+    "imdb_id": "tt2306299"
+  },
+  {
     "name": "C.I.D.",
     "type": "series",
     "imdb_id": "tt0401916"
@@ -25,19 +30,9 @@
     "imdb_id": "tt0168366"
   },
   {
-    "name": "Duel Masters",
-    "type": "series",
-    "imdb_id": "tt0404597"
-  },
-  {
     "name": "Game of Thrones",
     "type": "series",
     "imdb_id": "tt0944947"
-  },
-  {
-    "name": "Ninja Boy Rantaro",
-    "type": "series",
-    "imdb_id": "tt0306365"
   },
   {
     "name": "Rick and Morty",
@@ -55,6 +50,21 @@
     "imdb_id": "tt0434665"
   },
   {
+    "name": "Ninja Boy Rantaro",
+    "type": "series",
+    "imdb_id": "tt0306365"
+  },
+  {
+    "name": "Doctor Who",
+    "type": "series",
+    "imdb_id": "tt0436992"
+  },
+  {
+    "name": "Duel Masters",
+    "type": "series",
+    "imdb_id": "tt0404597"
+  },
+  {
     "name": "Hunter x Hunter",
     "type": "series",
     "imdb_id": "tt2098220"
@@ -63,16 +73,6 @@
     "name": "Smallville",
     "type": "series",
     "imdb_id": "tt0279600"
-  },
-  {
-    "name": "Doctor Who",
-    "type": "series",
-    "imdb_id": "tt0436992"
-  },
-  {
-    "name": "Sítio do Picapau Amarelo",
-    "type": "series",
-    "imdb_id": "tt0294196"
   },
   {
     "name": "NCIS: Los Angeles",
@@ -90,13 +90,13 @@
     "imdb_id": "tt2771780"
   },
   {
-    "name": "Miraculous: Tales of Ladybug & Cat Noir",
+    "name": "Sítio do Picapau Amarelo",
     "type": "series",
-    "imdb_id": "tt2580046"
+    "imdb_id": "tt0294196"
   },
   {
-    "name": "S.W.A.T.",
+    "name": "Downtown no Gaki no Tsukai ya Arahende!!",
     "type": "series",
-    "imdb_id": "tt6111130"
+    "imdb_id": "tt1368424"
   }
 ]

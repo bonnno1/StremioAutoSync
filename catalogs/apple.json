@@ -1,8 +1,8 @@
 [
   {
-    "name": "Cape Fear",
+    "name": "Bad Monkey",
     "type": "series",
-    "imdb_id": "tt34675596"
+    "imdb_id": "tt15203646"
   },
   {
     "name": "Slow Horses",
@@ -10,14 +10,14 @@
     "imdb_id": "tt5875444"
   },
   {
+    "name": "Cape Fear",
+    "type": "series",
+    "imdb_id": "tt34675596"
+  },
+  {
     "name": "Silo",
     "type": "series",
     "imdb_id": "tt14688458"
-  },
-  {
-    "name": "Bad Monkey",
-    "type": "series",
-    "imdb_id": "tt15203646"
   },
   {
     "name": "Ted Lasso",
@@ -40,6 +40,11 @@
     "imdb_id": "tt26598805"
   },
   {
+    "name": "Stick",
+    "type": "series",
+    "imdb_id": "tt31710249"
+  },
+  {
     "name": "The Morning Show",
     "type": "series",
     "imdb_id": "tt7203552"
@@ -50,19 +55,14 @@
     "imdb_id": "tt0804484"
   },
   {
-    "name": "12 12 12",
-    "type": "series",
-    "imdb_id": "tt32375763"
-  },
-  {
-    "name": "Stick",
-    "type": "series",
-    "imdb_id": "tt31710249"
-  },
-  {
     "name": "Shrinking",
     "type": "series",
     "imdb_id": "tt15677150"
+  },
+  {
+    "name": "12 12 12",
+    "type": "series",
+    "imdb_id": "tt32375763"
   },
   {
     "name": "See",
@@ -80,11 +80,6 @@
     "imdb_id": "tt9737326"
   },
   {
-    "name": "Dark Matter",
-    "type": "series",
-    "imdb_id": "tt19231492"
-  },
-  {
     "name": "Widow's Bay",
     "type": "series",
     "imdb_id": "tt33332385"
@@ -93,6 +88,11 @@
     "name": "Mythic Quest",
     "type": "series",
     "imdb_id": "tt8879940"
+  },
+  {
+    "name": "Dark Matter",
+    "type": "series",
+    "imdb_id": "tt19231492"
   },
   {
     "name": "Carpool Karaoke: The Series",

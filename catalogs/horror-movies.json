@@ -30,14 +30,14 @@
     "imdb_id": "tt41927454"
   },
   {
-    "name": "Victorian Psycho",
-    "type": "movie",
-    "imdb_id": "tt34374553"
-  },
-  {
     "name": "Other Mommy",
     "type": "movie",
     "imdb_id": "tt36586020"
+  },
+  {
+    "name": "Victorian Psycho",
+    "type": "movie",
+    "imdb_id": "tt34374553"
   },
   {
     "name": "X",
@@ -50,14 +50,14 @@
     "imdb_id": "tt26657236"
   },
   {
-    "name": "Alien",
-    "type": "movie",
-    "imdb_id": "tt0078748"
-  },
-  {
     "name": "Sinners",
     "type": "movie",
     "imdb_id": "tt31193180"
+  },
+  {
+    "name": "Alien",
+    "type": "movie",
+    "imdb_id": "tt0078748"
   },
   {
     "name": "The Shining",
@@ -70,21 +70,6 @@
     "imdb_id": "tt35514120"
   },
   {
-    "name": "Breeder",
-    "type": "movie",
-    "imdb_id": "tt9213874"
-  },
-  {
-    "name": "Nayyi Navelli",
-    "type": "movie",
-    "imdb_id": "tt40855841"
-  },
-  {
-    "name": "Godzilla Minus One",
-    "type": "movie",
-    "imdb_id": "tt23289160"
-  },
-  {
     "name": "The Substance",
     "type": "movie",
     "imdb_id": "tt17526714"
@@ -95,8 +80,23 @@
     "imdb_id": "tt32393988"
   },
   {
-    "name": "Coraline",
+    "name": "Gremlins",
     "type": "movie",
-    "imdb_id": "tt0327597"
+    "imdb_id": "tt0087363"
+  },
+  {
+    "name": "Psycho",
+    "type": "movie",
+    "imdb_id": "tt0054215"
+  },
+  {
+    "name": "Godzilla Minus One",
+    "type": "movie",
+    "imdb_id": "tt23289160"
+  },
+  {
+    "name": "Get Out",
+    "type": "movie",
+    "imdb_id": "tt5052448"
   }
 ]

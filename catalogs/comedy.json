@@ -20,24 +20,24 @@
     "imdb_id": "tt3444938"
   },
   {
-    "name": "The Simpsons",
-    "type": "series",
-    "imdb_id": "tt0096697"
-  },
-  {
     "name": "The Daily Show",
     "type": "series",
     "imdb_id": "tt0115147"
   },
   {
-    "name": "Late Show with David Letterman",
+    "name": "The Simpsons",
     "type": "series",
-    "imdb_id": "tt0106053"
+    "imdb_id": "tt0096697"
   },
   {
     "name": "The Late Show with Stephen Colbert",
     "type": "series",
     "imdb_id": "tt3697842"
+  },
+  {
+    "name": "Late Show with David Letterman",
+    "type": "series",
+    "imdb_id": "tt0106053"
   },
   {
     "name": "Family Guy",
@@ -70,19 +70,14 @@
     "imdb_id": "tt5247622"
   },
   {
-    "name": "Chibi Maruko-chan",
-    "type": "series",
-    "imdb_id": "tt0220204"
-  },
-  {
-    "name": "Sesame Street",
-    "type": "series",
-    "imdb_id": "tt0063951"
-  },
-  {
     "name": "2 Days and 1 Night",
     "type": "series",
     "imdb_id": "tt3247300"
+  },
+  {
+    "name": "Chibi Maruko-chan",
+    "type": "series",
+    "imdb_id": "tt0220204"
   },
   {
     "name": "Conan",
@@ -95,8 +90,13 @@
     "imdb_id": "tt11691774"
   },
   {
-    "name": "American Dad!",
+    "name": "Sesame Street",
     "type": "series",
-    "imdb_id": "tt0397306"
+    "imdb_id": "tt0063951"
+  },
+  {
+    "name": "The Rookie",
+    "type": "series",
+    "imdb_id": "tt7587890"
   }
 ]
