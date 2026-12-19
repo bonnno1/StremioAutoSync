@@ -15,9 +15,9 @@
     "imdb_id": "tt0306365"
   },
   {
-    "name": "Duel Masters",
+    "name": "Sítio do Picapau Amarelo",
     "type": "series",
-    "imdb_id": "tt0404597"
+    "imdb_id": "tt0294196"
   },
   {
     "name": "PAW Patrol",
@@ -25,9 +25,9 @@
     "imdb_id": "tt3121722"
   },
   {
-    "name": "Sítio do Picapau Amarelo",
+    "name": "Duel Masters",
     "type": "series",
-    "imdb_id": "tt0294196"
+    "imdb_id": "tt0404597"
   },
   {
     "name": "Miraculous: Tales of Ladybug & Cat Noir",
@@ -35,14 +35,14 @@
     "imdb_id": "tt2580046"
   },
   {
-    "name": "GG Bond",
-    "type": "series",
-    "imdb_id": "tt24191416"
-  },
-  {
     "name": "Doraemon",
     "type": "series",
     "imdb_id": "tt0069576"
+  },
+  {
+    "name": "GG Bond",
+    "type": "series",
+    "imdb_id": "tt24191416"
   },
   {
     "name": "Peppa Pig",
@@ -50,24 +50,9 @@
     "imdb_id": "tt0426769"
   },
   {
-    "name": "Rugrats",
-    "type": "series",
-    "imdb_id": "tt0101188"
-  },
-  {
-    "name": "Pokémon Horizons",
-    "type": "series",
-    "imdb_id": "tt26692417"
-  },
-  {
     "name": "The Fairly OddParents",
     "type": "series",
     "imdb_id": "tt0235918"
-  },
-  {
-    "name": "My Little Pony: Friendship Is Magic",
-    "type": "series",
-    "imdb_id": "tt1751105"
   },
   {
     "name": "Sítio do Picapau Amarelo",
@@ -75,9 +60,19 @@
     "imdb_id": "tt0149528"
   },
   {
-    "name": "Chiikawa",
+    "name": "Pokémon Horizons",
     "type": "series",
-    "imdb_id": "tt26997679"
+    "imdb_id": "tt26692417"
+  },
+  {
+    "name": "Rugrats",
+    "type": "series",
+    "imdb_id": "tt0101188"
+  },
+  {
+    "name": "My Little Pony: Friendship Is Magic",
+    "type": "series",
+    "imdb_id": "tt1751105"
   },
   {
     "name": "Ninjago: Masters of Spinjitzu",
@@ -90,8 +85,8 @@
     "imdb_id": "tt4859164"
   },
   {
-    "name": "Super Wings",
+    "name": "Chiikawa",
     "type": "series",
-    "imdb_id": "tt3600266"
+    "imdb_id": "tt26997679"
   }
 ]

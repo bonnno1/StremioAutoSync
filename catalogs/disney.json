@@ -20,11 +20,6 @@
     "imdb_id": "tt12324366"
   },
   {
-    "name": "The Mandalorian",
-    "type": "series",
-    "imdb_id": "tt8111088"
-  },
-  {
     "name": "Sin senos sí hay paraíso",
     "type": "series",
     "imdb_id": "tt5676412"
@@ -33,6 +28,11 @@
     "name": "VisionQuest",
     "type": "series",
     "imdb_id": "tt23112594"
+  },
+  {
+    "name": "The Mandalorian",
+    "type": "series",
+    "imdb_id": "tt8111088"
   },
   {
     "name": "What If...?",
@@ -45,14 +45,9 @@
     "imdb_id": "tt9253284"
   },
   {
-    "name": "Vitória",
+    "name": "The Remarried Empress",
     "type": "series",
-    "imdb_id": "tt36272837"
-  },
-  {
-    "name": "Rivals",
-    "type": "series",
-    "imdb_id": "tt21906238"
+    "imdb_id": "tt39325975"
   },
   {
     "name": "Daredevil: Born Again",
@@ -60,9 +55,14 @@
     "imdb_id": "tt18923754"
   },
   {
-    "name": "The Remarried Empress",
+    "name": "Rivals",
     "type": "series",
-    "imdb_id": "tt39325975"
+    "imdb_id": "tt21906238"
+  },
+  {
+    "name": "Vitória",
+    "type": "series",
+    "imdb_id": "tt36272837"
   },
   {
     "name": "WandaVision",
@@ -80,9 +80,9 @@
     "imdb_id": "tt16026746"
   },
   {
-    "name": "Star Wars: The Bad Batch",
+    "name": "Catch! Teenieping",
     "type": "series",
-    "imdb_id": "tt12708542"
+    "imdb_id": "tt15823370"
   },
   {
     "name": "The Enchanted Cave",
@@ -90,8 +90,8 @@
     "imdb_id": "tt33056946"
   },
   {
-    "name": "Catch! Teenieping",
+    "name": "Star Wars: The Bad Batch",
     "type": "series",
-    "imdb_id": "tt15823370"
+    "imdb_id": "tt12708542"
   }
 ]

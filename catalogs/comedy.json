@@ -40,11 +40,6 @@
     "imdb_id": "tt0106053"
   },
   {
-    "name": "Family Guy",
-    "type": "series",
-    "imdb_id": "tt0182576"
-  },
-  {
     "name": "Late Night with Seth Meyers",
     "type": "series",
     "imdb_id": "tt3513388"
@@ -53,6 +48,11 @@
     "name": "Young Hearts",
     "type": "series",
     "imdb_id": "tt0144724"
+  },
+  {
+    "name": "Family Guy",
+    "type": "series",
+    "imdb_id": "tt0182576"
   },
   {
     "name": "Infinite Challenge",
@@ -65,24 +65,9 @@
     "imdb_id": "tt4087032"
   },
   {
-    "name": "Men on a Mission",
-    "type": "series",
-    "imdb_id": "tt5247622"
-  },
-  {
-    "name": "2 Days and 1 Night",
-    "type": "series",
-    "imdb_id": "tt3247300"
-  },
-  {
     "name": "Chibi Maruko-chan",
     "type": "series",
     "imdb_id": "tt0220204"
-  },
-  {
-    "name": "Conan",
-    "type": "series",
-    "imdb_id": "tt1637574"
   },
   {
     "name": "Only Murders in the Building",
@@ -90,13 +75,28 @@
     "imdb_id": "tt11691774"
   },
   {
+    "name": "Conan",
+    "type": "series",
+    "imdb_id": "tt1637574"
+  },
+  {
+    "name": "Men on a Mission",
+    "type": "series",
+    "imdb_id": "tt5247622"
+  },
+  {
+    "name": "Tulsa King",
+    "type": "series",
+    "imdb_id": "tt16358384"
+  },
+  {
     "name": "Sesame Street",
     "type": "series",
     "imdb_id": "tt0063951"
   },
   {
-    "name": "The Rookie",
+    "name": "2 Days and 1 Night",
     "type": "series",
-    "imdb_id": "tt7587890"
+    "imdb_id": "tt3247300"
   }
 ]
