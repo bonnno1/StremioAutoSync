@@ -25,6 +25,11 @@
     "imdb_id": "tt3121722"
   },
   {
+    "name": "Doraemon",
+    "type": "series",
+    "imdb_id": "tt0069576"
+  },
+  {
     "name": "Duel Masters",
     "type": "series",
     "imdb_id": "tt0404597"
@@ -33,11 +38,6 @@
     "name": "Miraculous: Tales of Ladybug & Cat Noir",
     "type": "series",
     "imdb_id": "tt2580046"
-  },
-  {
-    "name": "Doraemon",
-    "type": "series",
-    "imdb_id": "tt0069576"
   },
   {
     "name": "GG Bond",
@@ -50,19 +50,9 @@
     "imdb_id": "tt0426769"
   },
   {
-    "name": "The Fairly OddParents",
-    "type": "series",
-    "imdb_id": "tt0235918"
-  },
-  {
     "name": "Sítio do Picapau Amarelo",
     "type": "series",
     "imdb_id": "tt0149528"
-  },
-  {
-    "name": "Pokémon Horizons",
-    "type": "series",
-    "imdb_id": "tt26692417"
   },
   {
     "name": "Rugrats",
@@ -70,14 +60,14 @@
     "imdb_id": "tt0101188"
   },
   {
-    "name": "My Little Pony: Friendship Is Magic",
+    "name": "The Fairly OddParents",
     "type": "series",
-    "imdb_id": "tt1751105"
+    "imdb_id": "tt0235918"
   },
   {
-    "name": "Ninjago: Masters of Spinjitzu",
+    "name": "Pokémon Horizons",
     "type": "series",
-    "imdb_id": "tt1871731"
+    "imdb_id": "tt26692417"
   },
   {
     "name": "The Loud House",
@@ -85,8 +75,18 @@
     "imdb_id": "tt4859164"
   },
   {
-    "name": "Chiikawa",
+    "name": "Ninjago: Masters of Spinjitzu",
     "type": "series",
-    "imdb_id": "tt26997679"
+    "imdb_id": "tt1871731"
+  },
+  {
+    "name": "My Little Pony: Friendship Is Magic",
+    "type": "series",
+    "imdb_id": "tt1751105"
+  },
+  {
+    "name": "Xou da Xuxa",
+    "type": "series",
+    "imdb_id": "tt0294228"
   }
 ]

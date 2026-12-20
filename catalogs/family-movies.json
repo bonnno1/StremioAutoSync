@@ -35,6 +35,11 @@
     "imdb_id": "tt2709692"
   },
   {
+    "name": "The Cat in the Hat",
+    "type": "movie",
+    "imdb_id": "tt2321555"
+  },
+  {
     "name": "Toy Story 5",
     "type": "movie",
     "imdb_id": "tt29355505"
@@ -45,9 +50,9 @@
     "imdb_id": "tt14413964"
   },
   {
-    "name": "Zootopia 2",
+    "name": "Coyote vs. Acme",
     "type": "movie",
-    "imdb_id": "tt26443597"
+    "imdb_id": "tt1756855"
   },
   {
     "name": "Elf",
@@ -55,19 +60,19 @@
     "imdb_id": "tt0319343"
   },
   {
+    "name": "It's a Wonderful Life",
+    "type": "movie",
+    "imdb_id": "tt0038650"
+  },
+  {
+    "name": "Zootopia 2",
+    "type": "movie",
+    "imdb_id": "tt26443597"
+  },
+  {
     "name": "The Polar Express",
     "type": "movie",
     "imdb_id": "tt0338348"
-  },
-  {
-    "name": "Coyote vs. Acme",
-    "type": "movie",
-    "imdb_id": "tt1756855"
-  },
-  {
-    "name": "Snow White",
-    "type": "movie",
-    "imdb_id": "tt6208148"
   },
   {
     "name": "Toy Story",
@@ -75,28 +80,23 @@
     "imdb_id": "tt0114709"
   },
   {
-    "name": "Shrek",
-    "type": "movie",
-    "imdb_id": "tt0126029"
-  },
-  {
-    "name": "It's a Wonderful Life",
-    "type": "movie",
-    "imdb_id": "tt0038650"
-  },
-  {
-    "name": "Inside Out",
-    "type": "movie",
-    "imdb_id": "tt2096673"
-  },
-  {
     "name": "The Angry Birds Movie 3",
     "type": "movie",
     "imdb_id": "tt32557122"
   },
   {
-    "name": "Sonic the Hedgehog 4",
+    "name": "Shrek",
     "type": "movie",
-    "imdb_id": "tt16744566"
+    "imdb_id": "tt0126029"
+  },
+  {
+    "name": "Coco",
+    "type": "movie",
+    "imdb_id": "tt2380307"
+  },
+  {
+    "name": "Zootopia",
+    "type": "movie",
+    "imdb_id": "tt2948356"
   }
 ]

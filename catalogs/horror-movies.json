@@ -30,14 +30,14 @@
     "imdb_id": "tt34374553"
   },
   {
-    "name": "Other Mommy",
-    "type": "movie",
-    "imdb_id": "tt36586020"
-  },
-  {
     "name": "Hansel & Gretel's Halloween",
     "type": "movie",
     "imdb_id": "tt41927454"
+  },
+  {
+    "name": "Other Mommy",
+    "type": "movie",
+    "imdb_id": "tt36586020"
   },
   {
     "name": "X",
@@ -50,19 +50,24 @@
     "imdb_id": "tt26657236"
   },
   {
+    "name": "Alien",
+    "type": "movie",
+    "imdb_id": "tt0078748"
+  },
+  {
+    "name": "Godzilla Minus One",
+    "type": "movie",
+    "imdb_id": "tt23289160"
+  },
+  {
     "name": "Sinners",
     "type": "movie",
     "imdb_id": "tt31193180"
   },
   {
-    "name": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+    "name": "Insidious: Out of the Further",
     "type": "movie",
-    "imdb_id": "tt32820897"
-  },
-  {
-    "name": "Alien",
-    "type": "movie",
-    "imdb_id": "tt0078748"
+    "imdb_id": "tt32393988"
   },
   {
     "name": "The Shining",
@@ -70,19 +75,19 @@
     "imdb_id": "tt0081505"
   },
   {
-    "name": "Werwulf",
-    "type": "movie",
-    "imdb_id": "tt35514120"
-  },
-  {
     "name": "Neon Genesis Evangelion: The End of Evangelion",
     "type": "movie",
     "imdb_id": "tt0169858"
   },
   {
-    "name": "Insidious: Out of the Further",
+    "name": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
     "type": "movie",
-    "imdb_id": "tt32393988"
+    "imdb_id": "tt32820897"
+  },
+  {
+    "name": "Werwulf",
+    "type": "movie",
+    "imdb_id": "tt35514120"
   },
   {
     "name": "The Substance",
@@ -93,10 +98,5 @@
     "name": "Get Out",
     "type": "movie",
     "imdb_id": "tt5052448"
-  },
-  {
-    "name": "Godzilla Minus One",
-    "type": "movie",
-    "imdb_id": "tt23289160"
   }
 ]
