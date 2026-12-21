@@ -75,19 +75,14 @@
     "imdb_id": "tt11691774"
   },
   {
-    "name": "Tulsa King",
-    "type": "series",
-    "imdb_id": "tt16358384"
-  },
-  {
     "name": "Conan",
     "type": "series",
     "imdb_id": "tt1637574"
   },
   {
-    "name": "The Amazing World of Gumball",
+    "name": "Tulsa King",
     "type": "series",
-    "imdb_id": "tt1942683"
+    "imdb_id": "tt16358384"
   },
   {
     "name": "The Late Late Show with Craig Ferguson",
@@ -98,5 +93,10 @@
     "name": "The Colbert Report",
     "type": "series",
     "imdb_id": "tt0458254"
+  },
+  {
+    "name": "The Amazing World of Gumball",
+    "type": "series",
+    "imdb_id": "tt1942683"
   }
 ]
