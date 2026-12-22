@@ -5,6 +5,11 @@
     "imdb_id": "tt4083422"
   },
   {
+    "name": "Game of Thrones",
+    "type": "series",
+    "imdb_id": "tt0944947"
+  },
+  {
     "name": "Kamen Rider",
     "type": "series",
     "imdb_id": "tt0156214"
@@ -35,11 +40,6 @@
     "imdb_id": "tt2306299"
   },
   {
-    "name": "Game of Thrones",
-    "type": "series",
-    "imdb_id": "tt0944947"
-  },
-  {
     "name": "Doctor Who",
     "type": "series",
     "imdb_id": "tt0056751"
@@ -60,14 +60,29 @@
     "imdb_id": "tt0436992"
   },
   {
-    "name": "Teen Titans Go!",
+    "name": "Reacher",
     "type": "series",
-    "imdb_id": "tt2771780"
+    "imdb_id": "tt9288030"
   },
   {
     "name": "Doraemon",
     "type": "series",
     "imdb_id": "tt0069576"
+  },
+  {
+    "name": "Teen Titans Go!",
+    "type": "series",
+    "imdb_id": "tt2771780"
+  },
+  {
+    "name": "Naruto",
+    "type": "series",
+    "imdb_id": "tt0409591"
+  },
+  {
+    "name": "Miraculous: Tales of Ladybug & Cat Noir",
+    "type": "series",
+    "imdb_id": "tt2580046"
   },
   {
     "name": "Smallville",
@@ -80,23 +95,8 @@
     "imdb_id": "tt2861424"
   },
   {
-    "name": "Miraculous: Tales of Ladybug & Cat Noir",
+    "name": "All Elite Wrestling: Dynamite",
     "type": "series",
-    "imdb_id": "tt2580046"
-  },
-  {
-    "name": "Reacher",
-    "type": "series",
-    "imdb_id": "tt9288030"
-  },
-  {
-    "name": "Hawaii Five-0",
-    "type": "series",
-    "imdb_id": "tt1600194"
-  },
-  {
-    "name": "S.W.A.T.",
-    "type": "series",
-    "imdb_id": "tt6111130"
+    "imdb_id": "tt10691888"
   }
 ]

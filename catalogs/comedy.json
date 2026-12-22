@@ -25,14 +25,14 @@
     "imdb_id": "tt0115147"
   },
   {
-    "name": "The Simpsons",
-    "type": "series",
-    "imdb_id": "tt0096697"
-  },
-  {
     "name": "Young Hearts",
     "type": "series",
     "imdb_id": "tt0144724"
+  },
+  {
+    "name": "The Simpsons",
+    "type": "series",
+    "imdb_id": "tt0096697"
   },
   {
     "name": "Late Show with David Letterman",
@@ -65,24 +65,29 @@
     "imdb_id": "tt4087032"
   },
   {
-    "name": "Infinite Challenge",
-    "type": "series",
-    "imdb_id": "tt4546568"
-  },
-  {
     "name": "Only Murders in the Building",
     "type": "series",
     "imdb_id": "tt11691774"
   },
   {
-    "name": "Conan",
+    "name": "The Amazing World of Gumball",
     "type": "series",
-    "imdb_id": "tt1637574"
+    "imdb_id": "tt1942683"
   },
   {
     "name": "Tulsa King",
     "type": "series",
     "imdb_id": "tt16358384"
+  },
+  {
+    "name": "Infinite Challenge",
+    "type": "series",
+    "imdb_id": "tt4546568"
+  },
+  {
+    "name": "Conan",
+    "type": "series",
+    "imdb_id": "tt1637574"
   },
   {
     "name": "The Late Late Show with Craig Ferguson",
@@ -93,10 +98,5 @@
     "name": "The Colbert Report",
     "type": "series",
     "imdb_id": "tt0458254"
-  },
-  {
-    "name": "The Amazing World of Gumball",
-    "type": "series",
-    "imdb_id": "tt1942683"
   }
 ]
