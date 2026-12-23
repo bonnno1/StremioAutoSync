@@ -30,14 +30,29 @@
     "imdb_id": "tt26657236"
   },
   {
+    "name": "Other Mommy",
+    "type": "movie",
+    "imdb_id": "tt36586020"
+  },
+  {
     "name": "Hansel & Gretel's Halloween",
     "type": "movie",
     "imdb_id": "tt41927454"
   },
   {
-    "name": "Other Mommy",
+    "name": "Werwulf",
     "type": "movie",
-    "imdb_id": "tt36586020"
+    "imdb_id": "tt35514120"
+  },
+  {
+    "name": "Whalefall",
+    "type": "movie",
+    "imdb_id": "tt28535715"
+  },
+  {
+    "name": "Alien",
+    "type": "movie",
+    "imdb_id": "tt0078748"
   },
   {
     "name": "Victorian Psycho",
@@ -45,9 +60,9 @@
     "imdb_id": "tt34374553"
   },
   {
-    "name": "Whalefall",
+    "name": "Insidious: Out of the Further",
     "type": "movie",
-    "imdb_id": "tt28535715"
+    "imdb_id": "tt32393988"
   },
   {
     "name": "X",
@@ -58,21 +73,6 @@
     "name": "Sinners",
     "type": "movie",
     "imdb_id": "tt31193180"
-  },
-  {
-    "name": "Insidious: Out of the Further",
-    "type": "movie",
-    "imdb_id": "tt32393988"
-  },
-  {
-    "name": "Alien",
-    "type": "movie",
-    "imdb_id": "tt0078748"
-  },
-  {
-    "name": "Werwulf",
-    "type": "movie",
-    "imdb_id": "tt35514120"
   },
   {
     "name": "The Shining",
@@ -90,8 +90,8 @@
     "imdb_id": "tt0087363"
   },
   {
-    "name": "Godzilla Minus One",
+    "name": "Get Out",
     "type": "movie",
-    "imdb_id": "tt23289160"
+    "imdb_id": "tt5052448"
   }
 ]

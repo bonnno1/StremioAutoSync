@@ -1,13 +1,13 @@
 [
   {
-    "name": "Raw",
-    "type": "series",
-    "imdb_id": "tt0185103"
-  },
-  {
     "name": "C.I.D.",
     "type": "series",
     "imdb_id": "tt0401916"
+  },
+  {
+    "name": "Raw",
+    "type": "series",
+    "imdb_id": "tt0185103"
   },
   {
     "name": "Good Mythical Morning",
@@ -20,14 +20,14 @@
     "imdb_id": "tt0063951"
   },
   {
-    "name": "Stranger Things",
-    "type": "series",
-    "imdb_id": "tt4574334"
-  },
-  {
     "name": "JoJo's Bizarre Adventure",
     "type": "series",
     "imdb_id": "tt2359704"
+  },
+  {
+    "name": "Stranger Things",
+    "type": "series",
+    "imdb_id": "tt4574334"
   },
   {
     "name": "Star Wars: The Clone Wars",
@@ -45,16 +45,6 @@
     "imdb_id": "tt4052886"
   },
   {
-    "name": "Thomas & Friends",
-    "type": "series",
-    "imdb_id": "tt0086815"
-  },
-  {
-    "name": "La promesa",
-    "type": "series",
-    "imdb_id": "tt22325164"
-  },
-  {
     "name": "Tantara",
     "type": "series",
     "imdb_id": "tt35685457"
@@ -65,9 +55,9 @@
     "imdb_id": "tt4786824"
   },
   {
-    "name": "Squid Game",
+    "name": "Thomas & Friends",
     "type": "series",
-    "imdb_id": "tt10919420"
+    "imdb_id": "tt0086815"
   },
   {
     "name": "Black Mirror",
@@ -75,14 +65,24 @@
     "imdb_id": "tt2085059"
   },
   {
-    "name": "Orange Is the New Black",
+    "name": "Squid Game",
     "type": "series",
-    "imdb_id": "tt2372162"
+    "imdb_id": "tt10919420"
+  },
+  {
+    "name": "La promesa",
+    "type": "series",
+    "imdb_id": "tt22325164"
   },
   {
     "name": "The Body",
     "type": "series",
     "imdb_id": "tt8014982"
+  },
+  {
+    "name": "Orange Is the New Black",
+    "type": "series",
+    "imdb_id": "tt2372162"
   },
   {
     "name": "BoJack Horseman",
