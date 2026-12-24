@@ -20,14 +20,14 @@
     "imdb_id": "tt3444938"
   },
   {
-    "name": "The Daily Show",
-    "type": "series",
-    "imdb_id": "tt0115147"
-  },
-  {
     "name": "Young Hearts",
     "type": "series",
     "imdb_id": "tt0144724"
+  },
+  {
+    "name": "The Daily Show",
+    "type": "series",
+    "imdb_id": "tt0115147"
   },
   {
     "name": "The Simpsons",
@@ -40,19 +40,14 @@
     "imdb_id": "tt0106053"
   },
   {
-    "name": "The Late Show with Stephen Colbert",
-    "type": "series",
-    "imdb_id": "tt3697842"
-  },
-  {
     "name": "Late Night with Seth Meyers",
     "type": "series",
     "imdb_id": "tt3513388"
   },
   {
-    "name": "Chibi Maruko-chan",
+    "name": "The Late Show with Stephen Colbert",
     "type": "series",
-    "imdb_id": "tt0220204"
+    "imdb_id": "tt3697842"
   },
   {
     "name": "Only Murders in the Building",
@@ -60,14 +55,19 @@
     "imdb_id": "tt11691774"
   },
   {
+    "name": "The Amazing World of Gumball",
+    "type": "series",
+    "imdb_id": "tt1942683"
+  },
+  {
     "name": "Family Guy",
     "type": "series",
     "imdb_id": "tt0182576"
   },
   {
-    "name": "The Amazing World of Gumball",
+    "name": "Chibi Maruko-chan",
     "type": "series",
-    "imdb_id": "tt1942683"
+    "imdb_id": "tt0220204"
   },
   {
     "name": "Tulsa King",
@@ -85,18 +85,18 @@
     "imdb_id": "tt7587890"
   },
   {
-    "name": "Infinite Challenge",
+    "name": "Come Home Love: Lo and Behold",
     "type": "series",
-    "imdb_id": "tt4546568"
+    "imdb_id": "tt22007716"
+  },
+  {
+    "name": "American Dad!",
+    "type": "series",
+    "imdb_id": "tt0397306"
   },
   {
     "name": "Conan",
     "type": "series",
     "imdb_id": "tt1637574"
-  },
-  {
-    "name": "Come Home Love: Lo and Behold",
-    "type": "series",
-    "imdb_id": "tt22007716"
   }
 ]

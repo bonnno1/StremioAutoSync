@@ -30,14 +30,14 @@
     "imdb_id": "tt5622316"
   },
   {
-    "name": "The Expanse",
-    "type": "series",
-    "imdb_id": "tt3230854"
-  },
-  {
     "name": "Goliath",
     "type": "series",
     "imdb_id": "tt4687880"
+  },
+  {
+    "name": "The Expanse",
+    "type": "series",
+    "imdb_id": "tt3230854"
   },
   {
     "name": "Sin senos sí hay paraíso",
@@ -50,9 +50,19 @@
     "imdb_id": "tt6741278"
   },
   {
+    "name": "Beast Games",
+    "type": "series",
+    "imdb_id": "tt31812476"
+  },
+  {
     "name": "Bosch",
     "type": "series",
     "imdb_id": "tt3502248"
+  },
+  {
+    "name": "Maxton Hall – The World Between Us",
+    "type": "series",
+    "imdb_id": "tt27792190"
   },
   {
     "name": "The Terminal List",
@@ -65,6 +75,11 @@
     "imdb_id": "tt18224594"
   },
   {
+    "name": "Off Campus",
+    "type": "series",
+    "imdb_id": "tt33546863"
+  },
+  {
     "name": "The Summer I Turned Pretty",
     "type": "series",
     "imdb_id": "tt14016500"
@@ -75,28 +90,13 @@
     "imdb_id": "tt12637874"
   },
   {
-    "name": "Off Campus",
+    "name": "The Legend of Vox Machina",
     "type": "series",
-    "imdb_id": "tt33546863"
-  },
-  {
-    "name": "Beast Games",
-    "type": "series",
-    "imdb_id": "tt31812476"
+    "imdb_id": "tt11247158"
   },
   {
     "name": "Tom Clancy's Jack Ryan",
     "type": "series",
     "imdb_id": "tt5057054"
-  },
-  {
-    "name": "Maxton Hall – The World Between Us",
-    "type": "series",
-    "imdb_id": "tt27792190"
-  },
-  {
-    "name": "The Legend of Vox Machina",
-    "type": "series",
-    "imdb_id": "tt11247158"
   }
 ]
