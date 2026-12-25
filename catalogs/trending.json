@@ -1,18 +1,13 @@
 [
   {
-    "name": "Eshref Tek",
-    "type": "series",
-    "imdb_id": "tt47723123"
-  },
-  {
-    "name": "Nocturne",
-    "type": "series",
-    "imdb_id": "tt26598805"
-  },
-  {
     "name": "Harry Potter",
     "type": "series",
     "imdb_id": "tt13918446"
+  },
+  {
+    "name": "Eshref Tek",
+    "type": "series",
+    "imdb_id": "tt47723123"
   },
   {
     "name": "Frisco King",
@@ -30,24 +25,19 @@
     "imdb_id": "tt32375763"
   },
   {
-    "name": "Tulsa King",
-    "type": "series",
-    "imdb_id": "tt16358384"
-  },
-  {
     "name": "Emily in Paris",
     "type": "series",
     "imdb_id": "tt8962124"
   },
   {
-    "name": "ted: the animated series",
+    "name": "Tulsa King",
     "type": "series",
-    "imdb_id": "tt36881756"
+    "imdb_id": "tt16358384"
   },
   {
-    "name": "Signal",
+    "name": "Nocturne",
     "type": "series",
-    "imdb_id": "tt5332206"
+    "imdb_id": "tt26598805"
   },
   {
     "name": "Tantara",
@@ -55,48 +45,58 @@
     "imdb_id": "tt35685457"
   },
   {
-    "name": "FROM",
-    "type": "series",
-    "imdb_id": "tt9813792"
-  },
-  {
-    "name": "Sacred Jewel",
-    "type": "series",
-    "imdb_id": "tt41939482"
-  },
-  {
-    "name": "Bleach",
-    "type": "series",
-    "imdb_id": "tt0434665"
-  },
-  {
-    "name": "One Piece",
-    "type": "series",
-    "imdb_id": "tt0388629"
-  },
-  {
     "name": "The Apothecary Diaries",
     "type": "series",
     "imdb_id": "tt26743760"
   },
   {
-    "name": "Unaccustomed Earth",
+    "name": "Signal",
     "type": "series",
-    "imdb_id": "tt36634761"
+    "imdb_id": "tt5332206"
   },
   {
-    "name": "Black Clover",
+    "name": "Amazing Night",
     "type": "series",
-    "imdb_id": "tt7441658"
+    "imdb_id": "tt32862759"
   },
   {
-    "name": "Natural High",
+    "name": "ted: the animated series",
     "type": "series",
-    "imdb_id": "tt30461072"
+    "imdb_id": "tt36881756"
   },
   {
-    "name": "The Lord of the Rings: The Rings of Power",
+    "name": "Ranma1/2",
     "type": "series",
-    "imdb_id": "tt7631058"
+    "imdb_id": "tt32766897"
+  },
+  {
+    "name": "Liao Zhai",
+    "type": "series",
+    "imdb_id": "tt36721183"
+  },
+  {
+    "name": "FROM",
+    "type": "series",
+    "imdb_id": "tt9813792"
+  },
+  {
+    "name": "The Gilded Age",
+    "type": "series",
+    "imdb_id": "tt4406178"
+  },
+  {
+    "name": "Yellowjackets",
+    "type": "series",
+    "imdb_id": "tt11041332"
+  },
+  {
+    "name": "The Simpsons",
+    "type": "series",
+    "imdb_id": "tt0096697"
+  },
+  {
+    "name": "One Piece",
+    "type": "series",
+    "imdb_id": "tt0388629"
   }
 ]
