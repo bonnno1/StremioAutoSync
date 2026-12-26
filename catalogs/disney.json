@@ -35,6 +35,11 @@
     "imdb_id": "tt5676412"
   },
   {
+    "name": "What If...?",
+    "type": "series",
+    "imdb_id": "tt10168312"
+  },
+  {
     "name": "WandaVision",
     "type": "series",
     "imdb_id": "tt9140560"
@@ -45,29 +50,9 @@
     "imdb_id": "tt9253284"
   },
   {
-    "name": "What If...?",
-    "type": "series",
-    "imdb_id": "tt10168312"
-  },
-  {
     "name": "The Remarried Empress",
     "type": "series",
     "imdb_id": "tt39325975"
-  },
-  {
-    "name": "Daredevil: Born Again",
-    "type": "series",
-    "imdb_id": "tt18923754"
-  },
-  {
-    "name": "Hawkeye",
-    "type": "series",
-    "imdb_id": "tt10160804"
-  },
-  {
-    "name": "Rivals",
-    "type": "series",
-    "imdb_id": "tt21906238"
   },
   {
     "name": "Catch! Teenieping",
@@ -75,9 +60,14 @@
     "imdb_id": "tt15823370"
   },
   {
-    "name": "X-Men '97",
+    "name": "Hawkeye",
     "type": "series",
-    "imdb_id": "tt16026746"
+    "imdb_id": "tt10160804"
+  },
+  {
+    "name": "Daredevil: Born Again",
+    "type": "series",
+    "imdb_id": "tt18923754"
   },
   {
     "name": "Dorohedoro",
@@ -85,9 +75,14 @@
     "imdb_id": "tt11147852"
   },
   {
-    "name": "Moon Knight",
+    "name": "X-Men '97",
     "type": "series",
-    "imdb_id": "tt10234724"
+    "imdb_id": "tt16026746"
+  },
+  {
+    "name": "Rivals",
+    "type": "series",
+    "imdb_id": "tt21906238"
   },
   {
     "name": "Moving",
@@ -98,5 +93,10 @@
     "name": "A Shop for Killers",
     "type": "series",
     "imdb_id": "tt26450613"
+  },
+  {
+    "name": "Moon Knight",
+    "type": "series",
+    "imdb_id": "tt10234724"
   }
 ]

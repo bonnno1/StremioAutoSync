@@ -15,11 +15,6 @@
     "imdb_id": "tt4083422"
   },
   {
-    "name": "Young Hearts",
-    "type": "series",
-    "imdb_id": "tt0144724"
-  },
-  {
     "name": "The Tonight Show Starring Jimmy Fallon",
     "type": "series",
     "imdb_id": "tt3444938"
@@ -30,14 +25,9 @@
     "imdb_id": "tt0096697"
   },
   {
-    "name": "The Daily Show",
+    "name": "Chibi Maruko-chan",
     "type": "series",
-    "imdb_id": "tt0115147"
-  },
-  {
-    "name": "Late Show with David Letterman",
-    "type": "series",
-    "imdb_id": "tt0106053"
+    "imdb_id": "tt0220204"
   },
   {
     "name": "The Amazing World of Gumball",
@@ -45,9 +35,29 @@
     "imdb_id": "tt1942683"
   },
   {
-    "name": "Chibi Maruko-chan",
+    "name": "The Daily Show",
     "type": "series",
-    "imdb_id": "tt0220204"
+    "imdb_id": "tt0115147"
+  },
+  {
+    "name": "Young Hearts",
+    "type": "series",
+    "imdb_id": "tt0144724"
+  },
+  {
+    "name": "Late Show with David Letterman",
+    "type": "series",
+    "imdb_id": "tt0106053"
+  },
+  {
+    "name": "The Rookie",
+    "type": "series",
+    "imdb_id": "tt7587890"
+  },
+  {
+    "name": "Family Guy",
+    "type": "series",
+    "imdb_id": "tt0182576"
   },
   {
     "name": "Late Night with Seth Meyers",
@@ -60,11 +70,6 @@
     "imdb_id": "tt3697842"
   },
   {
-    "name": "Family Guy",
-    "type": "series",
-    "imdb_id": "tt0182576"
-  },
-  {
     "name": "Only Murders in the Building",
     "type": "series",
     "imdb_id": "tt11691774"
@@ -75,21 +80,6 @@
     "imdb_id": "tt16358384"
   },
   {
-    "name": "The Rookie",
-    "type": "series",
-    "imdb_id": "tt7587890"
-  },
-  {
-    "name": "Good Mythical Morning",
-    "type": "series",
-    "imdb_id": "tt4087032"
-  },
-  {
-    "name": "Come Home Love: Lo and Behold",
-    "type": "series",
-    "imdb_id": "tt22007716"
-  },
-  {
     "name": "Ninja Boy Rantaro",
     "type": "series",
     "imdb_id": "tt0306365"
@@ -98,5 +88,15 @@
     "name": "American Dad!",
     "type": "series",
     "imdb_id": "tt0397306"
+  },
+  {
+    "name": "Good Mythical Morning",
+    "type": "series",
+    "imdb_id": "tt4087032"
+  },
+  {
+    "name": "Infinite Challenge",
+    "type": "series",
+    "imdb_id": "tt4546568"
   }
 ]

@@ -1,5 +1,10 @@
 [
   {
+    "name": "Harry Potter",
+    "type": "series",
+    "imdb_id": "tt13918446"
+  },
+  {
     "name": "Doraemon",
     "type": "series",
     "imdb_id": "tt4083422"
@@ -30,11 +35,6 @@
     "imdb_id": "tt0306365"
   },
   {
-    "name": "Bleach",
-    "type": "series",
-    "imdb_id": "tt0434665"
-  },
-  {
     "name": "Pokémon",
     "type": "series",
     "imdb_id": "tt0168366"
@@ -45,24 +45,34 @@
     "imdb_id": "tt9288030"
   },
   {
-    "name": "Doctor Who",
-    "type": "series",
-    "imdb_id": "tt0436992"
-  },
-  {
     "name": "Prison Break",
     "type": "series",
     "imdb_id": "tt0455275"
   },
   {
-    "name": "Miraculous: Tales of Ladybug & Cat Noir",
+    "name": "Bleach",
     "type": "series",
-    "imdb_id": "tt2580046"
+    "imdb_id": "tt0434665"
+  },
+  {
+    "name": "All Elite Wrestling: Dynamite",
+    "type": "series",
+    "imdb_id": "tt10691888"
   },
   {
     "name": "Doctor Who",
     "type": "series",
-    "imdb_id": "tt0056751"
+    "imdb_id": "tt0436992"
+  },
+  {
+    "name": "9-1-1",
+    "type": "series",
+    "imdb_id": "tt7235466"
+  },
+  {
+    "name": "Yu-Gi-Oh! Duel Monsters",
+    "type": "series",
+    "imdb_id": "tt0247902"
   },
   {
     "name": "Stranger Things",
@@ -70,28 +80,18 @@
     "imdb_id": "tt4574334"
   },
   {
-    "name": "Vikings",
-    "type": "series",
-    "imdb_id": "tt2306299"
-  },
-  {
     "name": "Smallville",
     "type": "series",
     "imdb_id": "tt0279600"
   },
   {
-    "name": "JoJo's Bizarre Adventure",
+    "name": "Miraculous: Tales of Ladybug & Cat Noir",
     "type": "series",
-    "imdb_id": "tt2359704"
+    "imdb_id": "tt2580046"
   },
   {
-    "name": "JUJUTSU KAISEN",
+    "name": "Teen Titans Go!",
     "type": "series",
-    "imdb_id": "tt12343534"
-  },
-  {
-    "name": "The Lord of the Rings: The Rings of Power",
-    "type": "series",
-    "imdb_id": "tt7631058"
+    "imdb_id": "tt2771780"
   }
 ]

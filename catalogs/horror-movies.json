@@ -35,6 +35,11 @@
     "imdb_id": "tt26657236"
   },
   {
+    "name": "Other Mommy",
+    "type": "movie",
+    "imdb_id": "tt36586020"
+  },
+  {
     "name": "Hansel & Gretel's Halloween",
     "type": "movie",
     "imdb_id": "tt41927454"
@@ -43,11 +48,6 @@
     "name": "Alien",
     "type": "movie",
     "imdb_id": "tt0078748"
-  },
-  {
-    "name": "Other Mommy",
-    "type": "movie",
-    "imdb_id": "tt36586020"
   },
   {
     "name": "Insidious: Out of the Further",
@@ -65,11 +65,6 @@
     "imdb_id": "tt28535715"
   },
   {
-    "name": "The Shining",
-    "type": "movie",
-    "imdb_id": "tt0081505"
-  },
-  {
     "name": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
     "type": "movie",
     "imdb_id": "tt32820897"
@@ -78,6 +73,11 @@
     "name": "Sinners",
     "type": "movie",
     "imdb_id": "tt31193180"
+  },
+  {
+    "name": "The Shining",
+    "type": "movie",
+    "imdb_id": "tt0081505"
   },
   {
     "name": "Gremlins",
@@ -93,5 +93,10 @@
     "name": "Godzilla Minus One",
     "type": "movie",
     "imdb_id": "tt23289160"
+  },
+  {
+    "name": "Victorian Psycho",
+    "type": "movie",
+    "imdb_id": "tt34374553"
   }
 ]
